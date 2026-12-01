@@ -1,10 +1,10 @@
 import Image from "next/image";
-import { Mic, Heart, Building, Award, Target, HelpCircle, Users } from "lucide-react";
+import { Mic, Heart, Building, Award, Target, HelpCircle } from "lucide-react";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "About Kyle Kinkin | JustDuckIt",
-  description: "Kyle Kinkin documents local history and places across Middle Tennessee. Founder of Decent Ducks Sanctuary. Based in Tennessee.",
+  description: "Kyle Kinkin films places and stories, founded Decent Ducks Sanctuary, and works on websites and systems. Based in Tennessee.",
   alternates: { canonical: "https://justduckit.xyz/about" },
 };
 
@@ -17,11 +17,10 @@ export default function About() {
     "alternateName": ["Duck", "JustDuckIt", "Ducksonx"],
     "url": "https://justduckit.xyz",
     "image": "https://justduckit.xyz/media/kyle-bandit-sanctuary.jpg",
-    "jobTitle": "Local history creator",
-    "description": "Documents local history and places across Middle Tennessee. Founder of Decent Ducks Sanctuary.",
+    "jobTitle": "Creator and founder",
+    "description": "Films places and stories. Founder of Decent Ducks Sanctuary. Works on websites and systems.",
     "address": {
       "@type": "PostalAddress",
-      "addressLocality": "Tennessee",
       "addressRegion": "TN"
     },
     "sameAs": [
@@ -41,7 +40,6 @@ export default function About() {
       <div className="mx-auto max-w-7xl px-6 py-24 sm:py-32 lg:px-8">
         <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-16 items-start">
 
-          {/* Sidebar */}
           <div className="lg:col-span-4 flex flex-col items-center lg:items-start space-y-6">
             <div className="relative h-80 w-80 overflow-hidden rounded-3xl border border-border shadow-2xl shadow-amber-500/5 group">
               <Image
@@ -56,8 +54,8 @@ export default function About() {
             </div>
             <div className="text-center lg:text-left space-y-2">
               <h2 className="text-2xl font-bold text-foreground">Kyle Kinkin</h2>
-              <p className="text-sm font-mono text-primary font-semibold">Local history & places</p>
-              <p className="text-xs text-muted-foreground">Middle Tennessee</p>
+              <p className="text-sm font-mono text-primary font-semibold">Places, stories, systems</p>
+              <p className="text-xs text-muted-foreground">Based in Tennessee</p>
             </div>
 
             <div className="w-full max-w-sm rounded-2xl border border-border bg-card/20 p-6 space-y-4">
@@ -65,7 +63,7 @@ export default function About() {
               <div className="space-y-3 text-sm text-muted-foreground font-sans">
                 <div className="flex items-center gap-2">
                   <Building className="h-4 w-4 text-primary" />
-                  <span>Local history films</span>
+                  <span>Films and stories</span>
                 </div>
                 <div className="flex items-center gap-2">
                   <Heart className="h-4 w-4 text-primary" />
@@ -101,13 +99,12 @@ export default function About() {
             </div>
           </div>
 
-          {/* Main */}
           <div className="lg:col-span-8 space-y-16">
 
             <div className="rounded-2xl border border-primary/20 bg-primary/5 p-6 space-y-2">
               <h2 className="text-lg font-bold text-foreground">Who is Kyle Kinkin?</h2>
               <p className="text-sm text-muted-foreground leading-relaxed">
-                Kyle Kinkin documents the history and places of Middle Tennessee — the spots people drive past every day. He is also the founder of Decent Ducks Sanctuary and a creative consultant at ZEN AI Co.
+                Kyle Kinkin films places and the stories around them. He founded Decent Ducks Sanctuary and works on websites and systems. Based in Tennessee.
               </p>
             </div>
 
@@ -115,15 +112,15 @@ export default function About() {
               <div className="space-y-2">
                 <span className="text-xs font-mono text-primary uppercase tracking-widest font-semibold">01</span>
                 <h1 className="text-4xl font-extrabold tracking-tight sm:text-5xl text-foreground">
-                  Local history, <span className="text-gradient-gold">on location</span>
+                  Places and <span className="text-gradient-gold">stories</span>
                 </h1>
               </div>
               <div className="space-y-4 text-sm text-muted-foreground leading-relaxed font-sans">
                 <p>
-                  Most history content stays on a map or in a textbook. Kyle films the places themselves — small towns, landmarks, and spots across Smithville, Cookeville, DeKalb County, and Middle Tennessee — then puts the fuller story online.
+                  Most content stays on a map or in a feed. Kyle films the places themselves — landmarks, towns, and spots worth stopping for — then puts the fuller story online.
                 </p>
                 <p>
-                  The work is place-based: a superlative or overlooked detail as the hook, then the context that doesn’t fit in a 60-second reel. Locals can find the spot. Visitors get the story behind it.
+                  The work is place-based: a detail or overlooked fact as the hook, then the context that doesn’t fit in a short reel. The location can change. The approach stays the same.
                 </p>
               </div>
             </section>
@@ -138,13 +135,13 @@ export default function About() {
               </div>
               <div className="space-y-4 text-sm text-muted-foreground leading-relaxed">
                 <p>
-                  Kyle founded Decent Ducks Sanctuary after raising ducks and seeing how many domestic birds end up dumped and unable to survive. The sanctuary is real animal care work based in Tennessee, with local partners at Broken Fence Farms.
+                  Kyle founded Decent Ducks Sanctuary after raising ducks and seeing how many domestic birds end up dumped and unable to survive. The sanctuary is real animal care work, with partners handling the grounds.
                 </p>
                 <p>
-                  The history films and the sanctuary are connected by the same land and the same interest in what is actually happening in Middle Tennessee — places, people, and animals.
+                  The films and the sanctuary share the same interest: what is actually happening on the ground, with places, people, and animals.
                 </p>
-                <a href="https://adoptaduck.org" target="_blank" rel="noopener noreferrer" className="text-sm font-semibold text-primary hover:underline">
-                  Decent Ducks Sanctuary →
+                <a href="/duck" className="text-sm font-semibold text-primary hover:underline">
+                  About Decent Ducks →
                 </a>
               </div>
             </section>
@@ -174,7 +171,7 @@ export default function About() {
               </div>
               <div className="space-y-4 text-sm text-muted-foreground leading-relaxed">
                 <p>
-                  Creative consulting with <a href="https://zenai.world/" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">ZEN AI Co.</a> on websites, automations, and systems. Local business visits for filming are handled through the Social page.
+                  Creative consulting with <a href="https://zenai.world/" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline">ZEN AI Co.</a> on websites, automations, and systems. Visits for filming are handled through the Social page.
                 </p>
                 <a href="/work" className="text-sm font-semibold text-primary hover:underline">Automations →</a>
               </div>
@@ -192,19 +189,19 @@ export default function About() {
                 <div className="space-y-2 border-b border-border/30 pb-4">
                   <p className="font-bold text-foreground">Who is Kyle Kinkin?</p>
                   <p className="text-muted-foreground pl-4 border-l border-primary/20">
-                    A Middle Tennessee creator who documents local history and places on camera. He also runs Decent Ducks Sanctuary and consults with ZEN AI Co.
+                    A creator who films places and stories. He also runs Decent Ducks Sanctuary and consults with ZEN AI Co.
                   </p>
                 </div>
                 <div className="space-y-2 border-b border-border/30 pb-4">
                   <p className="font-bold text-foreground">What is JustDuckIt?</p>
                   <p className="text-muted-foreground pl-4 border-l border-primary/20">
-                    Kyle’s brand and site. The main work is place-based history films and the deeper stories behind them.
+                    Kyle’s brand and site. The main work is place-based films and the deeper stories behind them.
                   </p>
                 </div>
                 <div className="space-y-2">
                   <p className="font-bold text-foreground">Where is this based?</p>
                   <p className="text-muted-foreground pl-4 border-l border-primary/20">
-                    Tennessee. Most filming covers Smithville, DeKalb County, Cookeville, and Middle Tennessee.
+                    Tennessee. The work is not limited to one town or county.
                   </p>
                 </div>
               </div>
