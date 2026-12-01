@@ -81,23 +81,16 @@ export default function Home() {
         <div className="mt-16 grid grid-cols-1 sm:grid-cols-3 gap-4">
           {paths.map((p) => {
             const Icon = p.icon;
-            const inner = (
-              <div className="rounded-2xl border border-border p-5 space-y-2 h-full hover:border-primary/40 transition">
-                <Icon className="h-5 w-5 text-primary" />
-                <h2 className="text-base font-semibold text-foreground">{p.title}</h2>
-                <p className="text-sm text-muted-foreground leading-relaxed">{p.body}</p>
-                <span className="text-sm font-semibold text-primary inline-flex items-center gap-1">
-                  {p.cta} <ArrowRight className="h-3 w-3" />
-                </span>
-              </div>
-            );
-            return p.external ? (
-              <a key={p.title} href={p.href} target="_blank" rel="noopener noreferrer" className="block">
-                {inner}
-              </a>
-            ) : (
+            return (
               <Link key={p.title} href={p.href} className="block">
-                {inner}
+                <div className="rounded-2xl border border-border p-5 space-y-2 h-full hover:border-primary/40 transition">
+                  <Icon className="h-5 w-5 text-primary" />
+                  <h2 className="text-base font-semibold text-foreground">{p.title}</h2>
+                  <p className="text-sm text-muted-foreground leading-relaxed">{p.body}</p>
+                  <span className="text-sm font-semibold text-primary inline-flex items-center gap-1">
+                    {p.cta} <ArrowRight className="h-3 w-3" />
+                  </span>
+                </div>
               </Link>
             );
           })}
