@@ -17,23 +17,22 @@ export default function Home() {
   const paths = [
     {
       icon: MapPin,
-      title: "Local History",
-      body: "Places you drive past. The full story behind the markers, towns, and superlatives.",
+      title: "Places & Stories",
+      body: "Short films about real places. The fuller story lives here.",
       href: "/history",
-      cta: "See the spots",
+      cta: "See the places",
     },
     {
       icon: Feather,
       title: "Sanctuary",
-      body: "Decent Ducks Sanctuary. Real animals, real land, the origin that started the work.",
-      href: "https://adoptaduck.org",
-      external: true,
-      cta: "Visit the sanctuary",
+      body: "Decent Ducks. Real animals, real care, the origin that started the work.",
+      href: "/duck",
+      cta: "About the sanctuary",
     },
     {
       icon: Briefcase,
       title: "Web & Systems",
-      body: "Custom sites and simple automations for local businesses. Filming these spots is part of how we help the area get found.",
+      body: "Custom sites and simple automations. Practical help when you need it.",
       href: "/work",
       cta: "Get a custom plan",
     },
@@ -54,20 +53,20 @@ export default function Home() {
       <div className="mx-auto max-w-5xl px-6 py-16 sm:py-24 lg:px-8">
         <div className="text-center max-w-2xl mx-auto space-y-5">
           <h1 className="text-4xl font-extrabold tracking-tight sm:text-5xl text-foreground">
-            Local history, the land, and practical help for Middle Tennessee
+            Places, stories, and the work behind them
           </h1>
           <p className="text-base sm:text-lg leading-relaxed text-foreground font-medium">
-            Short videos about places you drive past. The fuller story lives here. The same roads connect the sanctuary and the work we do for local businesses.
+            Short films about real places. The fuller story lives here. The sanctuary, the content, and practical systems all come from the same path.
           </p>
           <p className="text-sm text-muted-foreground">
-            Smithville, DeKalb County, Cookeville, and surrounding Middle Tennessee.
+            Based in Tennessee. Open to wherever the work goes.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
             <Link
               href="/history"
               className="flex items-center gap-2 rounded-xl bg-primary text-black font-semibold text-sm px-5 py-3 hover:bg-primary-hover transition cursor-pointer"
             >
-              <span>Local history</span>
+              <span>Places & stories</span>
               <ArrowRight className="h-4 w-4" />
             </Link>
             <Link
@@ -79,7 +78,6 @@ export default function Home() {
           </div>
         </div>
 
-        {/* Three paths */}
         <div className="mt-16 grid grid-cols-1 sm:grid-cols-3 gap-4">
           {paths.map((p) => {
             const Icon = p.icon;
@@ -105,13 +103,12 @@ export default function Home() {
           })}
         </div>
 
-        {/* History highlight if any */}
         {historyArticles.length > 0 && (
           <div className="mt-16">
             <div className="flex items-baseline justify-between border-b border-border pb-3 mb-6">
-              <h2 className="text-lg font-bold text-foreground">Places you drive past</h2>
+              <h2 className="text-lg font-bold text-foreground">Places & stories</h2>
               <Link href="/history" className="text-sm font-semibold text-primary hover:underline">
-                All history
+                All places
               </Link>
             </div>
             <div className="divide-y divide-border/60">
@@ -129,7 +126,6 @@ export default function Home() {
           </div>
         )}
 
-        {/* Recent articles */}
         <div className="mt-16">
           <div className="flex items-baseline justify-between border-b border-border pb-3 mb-6">
             <h2 className="text-lg font-bold text-foreground">Latest</h2>
@@ -153,7 +149,7 @@ export default function Home() {
 
         <div className="mt-16 border-t border-border/50 pt-10 max-w-2xl mx-auto text-sm text-muted-foreground leading-relaxed text-center">
           <p>
-            Filming local spots is part of how we document the same region the sanctuary sits on. The work for local businesses is the practical side of the same roads.
+            Films, the sanctuary, and practical systems. Based in Tennessee, open to the work wherever it goes.
           </p>
         </div>
       </div>
