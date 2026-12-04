@@ -1,0 +1,54 @@
+---
+title: "Salesforce Dropped an Open-Weight Voice Model That Listens and Acts"
+date: "2026-12-04"
+description: "SOV-Omni-1-Mini is a 31.4B Apache 2.0 model from Salesforce that takes spoken requests, reasons, and calls tools. It runs on your hardware and leads open-weight voice benchmarks."
+category: "AI & Tech"
+readTime: "7 min read"
+image: "/media/own-the-software-fire-the-tabs.jpg"
+---
+
+Salesforce put weights on Hugging Face yesterday for a model that does more than answer questions out loud.
+
+SOV-Omni-1-Mini takes speech, keeps the reasoning loop, and can emit a tool call. Not a transcript-then-chat pipeline. The speech goes in, the model decides, and the action comes out as structured output you can hand to your own stack. Apache 2.0. Your servers. Your data.
+
+The size is 31.4 billion parameters. The language core is Google’s Gemma 4 31B. A speech encoder sits in front. Salesforce’s Missionforce Sovereign AI team built it. On the model card it fits in BF16 on a single 80 GB H100 or H200. Context is 32k tokens. English only for now.
+
+That is the concrete thing that shipped on December 3.
+
+## Why the tool call matters
+
+Most voice models stop at text. You speak, it replies, someone else has to turn the reply into work. SOV-Omni-1-Mini is pointed at the next step. A person says what they need. The model figures out the steps, calls the tools, and finishes the job inside the conversation.
+
+Salesforce lists two modes. Speech-to-action for the agent path. Speech-to-speech if you just want the conversation. The interesting one for a builder is the first. You define the tools. The model produces the call. You run it on infrastructure you control.
+
+The benchmarks that matter here are the agent ones. On Artificial Analysis’ τ-Voice 2.0 it resolved 44.9 percent of simulated customer-service scenarios across airline, retail, and telecom. That put it first among open-weight models and twelfth overall. OpenAI’s GPT-Realtime-2.1 High sat at 35.8 percent on the same board. Google’s Gemini 3.8 Live at 35.6. Domain split was airline 57.3, telecom 40.7, retail 36.7.
+
+On Scale AI’s Audio MultiChallenge it cleared nearly 60 percent of multi-turn conversations that include noise, interruptions, and messy speech, ranking fifth overall and first open-weight. Big Bench Audio (spoken reasoning) hit 97 percent, second among open weights.
+
+These are not the numbers that make a closed model obsolete. They are the numbers that make a self-hosted option usable for the jobs that need a voice front door and a private back end.
+
+## What you actually get
+
+Download the weights. Run them with vLLM or Hugging Face Transformers. The model accepts 16 kHz speech as continuous audio plus text context (system prompt, tool definitions, history). Output is text or a structured tool call. It is turn-based, not full-duplex. Multilingual and interrupt-handling versions are listed as coming later. No date.
+
+Marc Benioff posted the Hugging Face link the same day. The model card is the source of the hardware and license details. Artificial Analysis and Scale AI are the source of the public scores Salesforce cited.
+
+For a small operator the practical cut is control. Voice is how a lot of real work still starts—field notes, intake, after-hours questions, a quick status check while your hands are dirty. Most of the good voice agents live behind someone else’s API. That is fine until the job involves records you cannot send out, or until the bill for the voice minutes and the tool calls starts looking like a second staff member.
+
+This one does not solve the latency problem or the English-only limit. It does put the weights in a license you can read and on hardware you can buy. If the tool definitions stay inside your network, the speech and the action stay inside your network.
+
+## Where it sits against the rest
+
+Amazon put Ergo on Hugging Face earlier in the week. 1.1 trillion parameters, 55 billion active, built for long-horizon coding and agent tasks, open weights under its own license with a $20 million hosting carve-out. Different job. Ergo is the big text coding agent. SOV-Omni-1-Mini is the smaller speech-to-tool agent that fits on one high-end GPU.
+
+Google’s MedGemma 2 also landed this week, open weights aimed at clinical tool calling and offline use on phones. Different domain. The pattern is the same: labs are shipping open-weight models that are meant to be agents, not chatbots, and they are shipping them in sizes that a determined team can actually run.
+
+Salesforce is not a model lab. It is a company that sells software to operators. The Missionforce team’s release is them saying the voice-to-action path is ready enough to put the weights in the open. That is a different signal than a research lab dropping a new leaderboard score.
+
+## The part that still needs proof
+
+The numbers are Salesforce’s and the benchmark labs’. They have not been re-run by independent teams on the exact same harness yet. The model is English-only and turn-based. Real-world latency on an H100 with voice activity detection and text-to-speech still has to be measured by the people who will run it. The tool-calling quality depends on how cleanly you write the tool definitions and how tightly you gate the actions that move money or change records.
+
+None of that is a reason to ignore the drop. It is the reason to treat the weights as a starting point, not a finished product. Download them. Point them at a narrow, high-value job that currently lives in a phone call or a voice note. Measure the resolution rate on your own scenarios. Keep the human on the step that matters.
+
+That is the builder move. The model shipped. The rest is whether it earns a place in the stack you already own.
