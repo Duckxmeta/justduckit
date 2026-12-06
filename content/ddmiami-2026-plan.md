@@ -4,22 +4,23 @@ Internal production plan for Kyle / Duck (@Ducksonx). **Not a site article.** Do
 
 Trip: leave the morning of Saturday, Dec 6, 2026. On the ground Dec 6–9. Event blocks Dec 7–9. Event times below are Miami / Eastern. Posting cadence is in Central Time.
 
-Read the TL;DR and the checklist on the plane. Use the shot list on the ground. Cut from the long-form and shorts maps after you get home. Do not treat this as a script you have to hit word for word.
+Read the TL;DR, the talking prompts, and the checklist on the plane. Use the shot list on the ground. Cut from the long-form and shorts maps after you get home. Do not treat this as a script you have to hit word for word. You are shooting on a phone and editing on a laptop. That is enough.
 
 ---
 
 ## Contents
 
 1. [One-screen TL;DR](#1-one-screen-tldr)
-2. [Gear and pre-arrival mindset](#2-gear-and-pre-arrival-mindset)
-3. [Shot list by event block](#3-shot-list-by-event-block)
-4. [Five long-form YouTube concepts](#4-five-long-form-youtube-concepts)
-5. [Shorts extraction map](#5-shorts-extraction-map)
-6. [Post-trip posting cadence](#6-post-trip-posting-cadence)
-7. [The stand-out angle](#7-the-stand-out-angle)
-8. [Zero-reshoot safety](#8-zero-reshoot-safety)
-9. [Low light, the yacht, and consent](#9-low-light-the-yacht-and-consent)
-10. [Facts, unknowns, and copy rules](#10-facts-unknowns-and-copy-rules)
+2. [Talking Prompts](#2-talking-prompts)
+3. [Gear and pre-arrival mindset](#3-gear-and-pre-arrival-mindset)
+4. [Shot list by event block](#4-shot-list-by-event-block)
+5. [Five long-form YouTube concepts](#5-five-long-form-youtube-concepts)
+6. [Shorts extraction map](#6-shorts-extraction-map)
+7. [Post-trip posting cadence](#7-post-trip-posting-cadence)
+8. [The stand-out angle](#8-the-stand-out-angle)
+9. [Zero-reshoot safety](#9-zero-reshoot-safety)
+10. [Low light, the yacht, and consent](#10-low-light-the-yacht-and-consent)
+11. [Facts, unknowns, and copy rules](#11-facts-unknowns-and-copy-rules)
 
 ---
 
@@ -42,7 +43,7 @@ Read the TL;DR and the checklist on the plane. Use the shot list on the ground. 
 **Capture order, if time gets tight**
 
 1. One honest hotel-room talking head on Dec 6 (stakes, Hunter if you have it, auction names).
-2. Dog Pod A-roll you control (light, mic, a full take).
+2. Dog Pod A-roll you control (a quiet corner, phone propped, a full take).
 3. Championship floor: cards, hands, faces you have consent for, your reaction — not the bracket you can look up later.
 4. Yacht: boarding, water, skyline, one quiet sentence on deck.
 5. Swag line, rooftop wide, hangover faces, and every room in B-roll.
@@ -59,19 +60,46 @@ Read the TL;DR and the checklist on the plane. Use the shot list on the ground. 
 
 ---
 
-## 2. Gear and pre-arrival mindset
+## 2. Talking Prompts
+
+If you blank, pick one of these, look at the phone, and answer it like you would answer a friend. Do not interview yourself. Do not try to land a hook. Talk until the thought is finished, then stop. Two takes is plenty. Use these any day, in any room.
+
+1. What’s the difference between this and New York?
+2. What would I tell myself before this trip?
+3. Who in this room didn’t expect to be here?
+4. What did this room feel like compared to where I was a year ago?
+5. Why did I get on the plane if money is this tight?
+6. What’s the object in my bag that proves I did the work?
+7. Who here am I actually curious about, and why?
+8. If I only get one honest sentence from today, what is it?
+9. Am I in the room, or am I just filming the room?
+10. What would I tell the sanctuary if it could see this?
+
+Broke but present. Honest, not fishing for sympathy. A duck from a sanctuary, curious about this network, not pretending he already runs it.
+
+---
+
+## 3. Gear and pre-arrival mindset
+
+You have a phone and a laptop. That is the kit. No mics, no tripods, no lights, no gimbal. The work is closeness, a steady surface, and dumping files every night.
 
 ### Pack and charge before wheels up
 
-- Phone cleared of space. Offload old camera roll tonight. A second phone or a drive in the bag if you have one.
-- Every battery, the big power bank, wall brick, and the cables that actually fit.
-- A lav or wireless mic, plus a deadcat / windscreen. Rooftop and bay wind will ruin built-in audio.
-- A small tripod, clamp, or sit-on-the-table stand for the hotel-room and Dog Pod takes.
-- A zip bag or rain sleeve for spray on the yacht.
-- A tiny light or a phone light you have tested. Do not count on club lighting.
+- Phone cleared of space. Offload the old camera roll to the laptop tonight.
+- Laptop in the bag. That is your backup drive. Make a folder per day (`2026-12-06` through `2026-12-09`) before you fly.
+- Charger, the cables that actually fit the phone and the laptop, and a power bank. Mid-day top-ups matter more when this is the only camera.
+- A zip bag or a grocery bag for spray on the yacht. Wipe the lens more than you think.
 - Hunter card and extras: confirm what is already shipped, what is in the carry-on, and what you still need to pick up in Miami. Film the proof you actually have.
 - A note on your lock screen or in a pinned memo: Atlas, Chico, Goji. Do not invent auction prices or end dates on camera. Say “live auction” and hold the cards, or cut to a screen recording later.
-- Backup: one empty folder per day (`2026-12-06` through `2026-12-09`). Dump and label each night. Do not wait until the airport on the 9th.
+- Backup habit: dump each day’s clips to the laptop every night. Do not wait until the airport on the 9th.
+
+### Phone-only audio and stability
+
+- Get close. The phone microphone is fine within a couple of feet, in a room that is not a DJ set. Sit or stand closer than feels natural.
+- Prop the phone against the laptop, a water bottle, a stacked book, or a bag. Lean it on a rail or a table edge. Two hands if you are standing. Do not walk and talk on a moving deck.
+- Face a window or an open doorway for talking heads. Do not film with a bright sign or the skyline behind you.
+- On a roof or the water, put your body between the wind and the phone, and cup a hand around the bottom of the phone, where the mic usually is.
+- If you have earbuds, listen to the take once before you leave the room. If a room is too loud, get the pictures and record the sentence later in the hotel, sitting close to the phone, same shirt if you can.
 
 ### Think about this on the plane
 
@@ -97,23 +125,23 @@ This is the safest A-roll day you will get. Use it.
 | --- | --- | --- | --- |
 | Landing | Window, jet bridge, one wide of arrivals. Horizontal and vertical. | Seat, then curb | Nothing, or one line: “Tennessee to Miami. We’re in it.” |
 | Hotel wide | Room, view if you have one, badge / schedule on the table. | Stand in the doorway, then sit | “This is the room. Tomorrow the week starts.” |
-| Stakes talking head (45–90 sec, two takes) | Clean light, mic on, phone on the stand. Do this before you get tired. | Desk or window. Leave space on the left or right for later B-roll. | See sample lines below. |
-| Hunter / extras | Hands, sleeve, packing slip or box if you have it. Close and wide. | Desk, good light | “We packed this and got it here. That’s the work.” |
+| Stakes talking head (45–90 sec, two takes) | Window light, phone propped on the laptop or a bag. Sit close. Do this before you get tired. | Desk or window. Leave space on the left or right for later B-roll. | See sample lines below, or answer a Talking Prompt. |
+| Hunter / extras | Hands, sleeve, packing slip or box if you have it. Close and wide. | Desk, facing the window | “We packed this and got it here. That’s the work.” |
 | Auction card | Atlas, Chico, Goji on the desk, then one at a time in hand. | Same desk | Name the three cards. No invented numbers. |
 | Exterior scout | Arlo Hotel / Higher Ground from the sidewalk. Signage, entrance, street. | Across the street, then at the door | Nothing. Confirm where Swag Drop actually lines up. |
-| Logistics voice memo (audio only is fine) | What you still do not know. | Walking | Dog Pod access, VIP dinner location, Dec 8 dinner vs boarding. Ask at check-in or in the pack chat. |
+| Logistics voice memo (audio only is fine) | What you still do not know. | Walking, phone close to your mouth | Dog Pod access, VIP dinner location, Dec 8 dinner vs boarding. Ask at check-in or in the pack chat. |
 
 **Dec 6 talking-head sample (take twice, do not chase a perfect take):**
 
 > “I’m Duck. I run a duck sanctuary in Tennessee, and I build with this pack. I already did DDNYC. I’m here because the rooms still matter. We packed a Hunter card and extras to get them into this week. I’ve got a live auction — Atlas, Chico, and Goji — running while I’m on the ground. I’ll be honest: I’m making this trip in the financial negatives. So the work has to come home with me. No reshoots. Locked the duck in.”
 
-Trim later. Do not turn this into a fundraiser unless you decide that on purpose after the trip.
+Trim later. Do not turn this into a fundraiser unless you decide that on purpose after the trip. If the sample feels stiff, ignore it and answer: “What would I tell myself before this trip?”
 
 ---
 
-## 3. Shot list by event block
+## 4. Shot list by event block
 
-How to use the tables: if you only have thirty seconds, shoot the **must** row. **Say** lines are prompts, not teleprompter copy. Talk like yourself. Ask before faces and before anyone else’s cards.
+How to use the tables: if you only have thirty seconds, shoot the **must** row. **Say** lines are prompts, not teleprompter copy. Talk like yourself. If you blank, use a [Talking Prompt](#2-talking-prompts). Ask before faces and before anyone else’s cards.
 
 For every block: one horizontal wide (YouTube), one vertical (shorts), and 10–15 seconds of room tone or close audio if you can.
 
@@ -124,9 +152,9 @@ For every block: one horizontal wide (YouTube), one vertical (shorts), and 10–
 | Priority | What to capture | Where to stand | What to say |
 | --- | --- | --- | --- |
 | Must | The line, the table, something you can hold (badge, bag, merch). Hands first, faces only with consent. | Across the room for a wide, then 45 degrees off the table so you are not blocking. | “This is how the week actually starts. Not a keynote. A table you can hold.” |
-| Must | Your face, in the room, mid-day, before the light gets clubby. 20–30 sec vertical. | Back to a wall, room visible over your shoulder. | “Welcome party at Higher Ground. Same lesson as New York: culture has to be wearable or it stays a profile picture.” |
+| Must | Your face, in the room, mid-day, before the light gets clubby. 20–30 sec vertical. | Back to a wall, room visible over your shoulder. Phone close. | “Welcome party at Higher Ground. Same lesson as New York: culture has to be wearable or it stays a profile picture.” |
 | Should | Dog Pod exterior and a clean interior wide before it is packed. Signage if it exists. | Doorway first, then inside a corner, not in someone else’s shot. | “This is the Dog Pod. First time this exists on site. If you’re a creator, this is the workbench.” |
-| Should | You working in the Pod: mic on, one full take of a hook for video 3 or 5. This is your backup studio. | Sit, lock the phone, check audio with headphones if you have them. | See Dog Pod lines under video 3. Do a second take immediately. |
+| Should | You working in the Pod: phone propped, sit close, one full take of a hook for video 3 or 5. This is your backup quiet room. Check the take with earbuds if you have them. | Sit, prop the phone on a table or your laptop, then do a second take immediately. | See the video 3 prompts, or fall back to Talking Prompts. |
 | Nice | Details: lanyards, pixel-dog merch, the room filling up, a handshake you have permission to film. | Chest height, short bursts, then the phone goes away. | Nothing. Let the room talk. |
 | Nice | A Pack “we” line for brand cuts, filmed once the room has a pulse. | Same wall as the mid-day take. | “Our pack is in the same room. That’s the product.” |
 
@@ -141,16 +169,16 @@ For every block: one horizontal wide (YouTube), one vertical (shorts), and 10–
 
 ### Dec 7 — Rooftop Kick-Off, 8–11pm, Arlo
 
-Low light. Wind. Music. Read [section 9](#9-low-light-the-yacht-and-consent) before you go up.
+Low light. Wind. Music. Read [section 10](#10-low-light-the-yacht-and-consent) before you go up.
 
 | Priority | What to capture | Where to stand | What to say |
 | --- | --- | --- | --- |
 | Must | Skyline + crowd wide, then a tighter shot of the floor. Horizontal and vertical. Stabilize on a rail or table. | Edge of the floor, not the center. Get the city in the background once. | Nothing on the wide. |
-| Must | One 15–25 sec vertical to camera before it is too loud, or on a quieter corner of the roof. | Back to the skyline or a light source in front of you, not behind. | “Rooftop kick-off at the Arlo. DDNYC had a roof too. The lesson didn’t change: physical presence still matters.” |
+| Must | One 15–25 sec vertical to camera before it is too loud, or on a quieter corner of the roof. | Back to the skyline or a light source in front of you, not behind. Phone close, hand cupped around the bottom for wind. | “Rooftop kick-off at the Arlo. DDNYC had a roof too. The lesson didn’t change: physical presence still matters.” |
 | Should | Details: lights, glasses, merch in the wild, a consenting friend. | Chest height. | Let them talk if they want. Do not shout a monologue over the DJ. |
 | Nice | A silent reaction shot of you taking the room in. Use it as a cutaway in video 4. | Someone else holds the phone, or a locked shot you walk into. | Nothing. |
 
-If audio is trash, you still need the pictures. The sentences can be recorded on Dec 6 or in the Dog Pod and laid over the roof later. Do not yell a second take into wind.
+If audio is trash, you still need the pictures. The sentences can be recorded on Dec 6, in the Dog Pod, or back in the hotel and laid over the roof later. Do not yell a second take into wind.
 
 ### Dec 8 — Rip & Sip / DDL Miami Championship
 
@@ -162,7 +190,7 @@ Note: your DDNYC recap already described an IRL tournament on felt in New York �
 | --- | --- | --- | --- |
 | Must | Exterior of Collectors Club and a Wynwood street wide. This is also your TikTok / Facebook place-setting, not a history lecture. | Across the street, then at the door. | “Wynwood. Collectors Club. This is the championship room.” |
 | Must | Floor wide: tables, play, the shape of the room. Then close on hands, sleeves, cards — your cards, or someone who said yes. | Along the wall or at the foot of a table, never over a shoulder mid-decision without a nod. | Nothing on the wide. |
-| Must | Your face, mid-event, 20–30 sec. This is the hook for video 2. | Wall, room behind you, mic on. | “Top 16 made it from a screen to a table. That’s the whole game we play in public too: you either get in the chair or you watch the recap.” |
+| Must | Your face, mid-event, 20–30 sec. This is the hook for video 2. | Wall, room behind you, phone close. | “Top 16 made it from a screen to a table. That’s the whole game we play in public too: you either get in the chair or you watch the recap.” |
 | Should | One match sequence: shuffle, play, reaction, result — enough to cut a 20-sec short. Stay on one table. | Side angle, then a reaction two-shot if both people agree. | Ask first: “You good if I film this game?” |
 | Should | Rip & Sip texture: a pack opening, a pour, a toast, only if it is actually happening in front of you. Do not stage a fake rip if the room is in tournament lock. | Standing back from the table. | “Cards left the screen. They’re on felt now.” |
 | Nice | Winner / podium / prize moment if it happens in front of you. No invented prize names. Film what is visible. | Same rule as a finish line: don’t block, get the face and the object. | A clean congrats, then stop talking. |
@@ -180,7 +208,7 @@ Boarding 7–8pm. Voyage 8pm–midnight. Motion, wind, spray, low light, music. 
 | --- | --- | --- | --- |
 | Must | Dock / boarding line, the boat’s name if it is visible, people stepping on. Horizontal and vertical. | On the dock first, off to the side of the line, then one shot once you are aboard. | “This is the boat. We got here the long way.” |
 | Must | Bay and skyline B-roll: departure, water, lights on the shore, the deck in wide. Lock against a rail. Shoot bursts, not one long shaky pan. | Rail, mid-ship if you can, out of traffic. | Nothing. |
-| Must | One quiet sentence on deck, or on the dock before music takes over. Mic on, deadcat on, face lit from the boat or the city, not from behind. Two takes. | Find the most sheltered corner. If it is impossible, record the line back at the hotel after, and say so in the edit if it matters. | See marina-to-yacht lines under video 1. |
+| Must | One quiet sentence on deck, or on the dock before music takes over. Get close to the phone, cup a hand around it for wind, face lit from the boat or the city, not from behind. Two takes. | Find the most sheltered corner. If it is impossible, record the line back at the hotel after, and say so in the edit if it matters. | Answer one of the video 1 prompts. |
 | Should | Hands on the rail, your shoes on the deck, a glass, a consenting friend, the wake. These are the cutaways that save the video. | Waist height and close. | Nothing. |
 | Should | A 10-sec silent look at the city — the “I cannot believe this is the room” face. | Someone else shoots, or you set the phone and step in. | Nothing. |
 | Nice | Boarding window atmosphere, a toast, a pack photo you actually want to keep. | Only with consent. Offer to send them the still. | Keep it human. This is not a brand activation video. |
@@ -194,132 +222,102 @@ Do not walk backwards on a moving deck for a shot. Do not lean over a rail with 
 | Priority | What to capture | Where to stand | What to say |
 | --- | --- | --- | --- |
 | Must | Morning wide of the room: coffee, leftover badges, people who stayed. | Doorway, then a table. | “Last block. Hangover Hangout. The week is already trying to spit us back onto the sidewalk.” |
-| Must | Thank-you talking head, 20–40 sec, daylight, mic on. Two takes. | Window or a quiet corner. | “Thankful for the connections. The work starts when we get home. Rise and quack.” |
+| Must | Thank-you talking head, 20–40 sec, daylight, phone close. Two takes. | Window or a quiet corner. Prop the phone if you can. | “Thankful for the connections. The work starts when we get home. Rise and quack.” |
 | Should | Faces you will follow up with, with consent. A few stills for Instagram’s archive. | Sit with people. Phone down between clips. | “Can I take one for the archive?” |
 | Should | Anything you missed: Hunter in the room, a card, a Dog Pod last take, a clean exterior of the Arlo in morning light. | Before you leave for the airport. | Fill the hole. Do not invent a new concept here. |
 | Nice | A last vertical on the sidewalk. | Outside the hotel. | “We’re heading back to Tennessee. The clips come with us.” |
 
 ---
 
-## 4. Five long-form YouTube concepts
+## 5. Five long-form YouTube concepts
 
-All of these are 8–15 minutes. Quack Journalism: concrete room first, then the lesson. Titles are working titles — tighten them in the edit if the footage says something sharper. Do not fake a scene you did not shoot.
+All of these are 8–15 minutes, cut at home on the laptop from phone footage. Quack Journalism: concrete room first, then the lesson. Titles are working titles — tighten them in the edit if the footage says something sharper. Do not fake a scene you did not shoot.
+
+You do not need a script or a shot list for these. Hold the phone, ask yourself one prompt, and keep talking until the answer is real. If you dry up, flip back to [Talking Prompts](#2-talking-prompts).
 
 ### Video 1 — From a Marina Job to a Miami Yacht
 
-**Working title:** From a Marina Job to a Miami Yacht  
-**Length:** 10–12 min  
-**Hook (first 15 sec):** Deck of The Vessel, night water, then your face: “I used to work at a marina. Tonight I’m on a pack yacht in Biscayne Bay. This is the long way around.”
+**Working title:** From a Marina Job to a Miami Yacht
 
-Tell the marina chapter in your own words. Do not invent job titles, dates, or a tidy moral you do not believe. If a detail is fuzzy, skip it. The contrast is the story: work you already did around boats, a sanctuary in Tennessee, a pack that put a finale on the water, and you standing there anyway.
+**Core idea:** I used to work around boats for a paycheck, and tonight I’m on a pack yacht in Biscayne Bay — same kind of water, a very different reason I’m standing here.
 
-**Beat outline**
+**Prompts (ask yourself on camera):**
 
-1. **Open on the boat** (0:00–1:00). Boarding and water. Hook line.
-2. **The old room** (1:00–3:30). Marina work, said plainly. What boats meant when they were a job, not a backdrop. Cut with whatever stills or B-roll you already have at home — only real pictures.
-3. **The middle** (3:30–7:00). Sanctuary life, crypto / Pack work, DDNYC as the last time you got on a plane for this pack. One or two New York stills or clips you already published, clearly marked as DDNYC if you use them.
-4. **This deck** (7:00–10:00). Dogs at Sea. Faces, water, one quiet lesson: you do not get this room by wishing. You get it by doing the unglamorous work and then showing up.
-5. **Button** (last 45 sec). “The boat is a picture. The work is what we take home.” Point to the sanctuary, the cards, the next video. End card: Quack Journalism / Just Duck It.
+- What did boats mean when they were a job, not a backdrop?
+- What did this deck feel like compared to where I was a year ago?
+- How did a sanctuary in Tennessee and a pack like this get me onto this boat?
+- What would I tell myself on that first marina shift if I could show him this room?
+- What’s honest about being broke and still being present on this deck?
 
-**Shots it needs**
-
-- Dec 8 boarding, water, skyline, one clean deck line (or a hotel-room line if the deck is unusable).
-- Dec 6 stakes head, trimmed of auction detail if it clutters this cut.
-- Home B-roll after you return: sanctuary, hands at work — shoot this Dec 10 or 11 so you are not stuck without it.
-- Optional: a single marina still if you have one that is yours. If you don’t, do not scrape the internet. Words are enough.
+Tell the marina chapter in your own words. Skip any detail you would have to invent.
 
 ### Video 2 — The Championship Is the Grind
 
-**Working title:** The Championship Is the Grind  
-**Length:** 8–12 min  
-**Hook:** Hands on a felt table, then you: “The Top 16 already earned this chair on a screen. Today it counts in a room. I know that feeling.”
+**Working title:** The Championship Is the Grind
 
-This is not a play-by-play of a tournament you may not win, and not a prize recap. It is the DDL Miami Championship as a picture of your own grind: online work, then an IRL test, in public, with something at stake. Tie it lightly to self-acceptance — staying in the chair as yourself, not as a sharper PFP — and to proof of work.
+**Core idea:** The Top 16 already earned this chair on a screen, and watching them sit down in a real room looks a lot like the grind I know off the table.
 
-**Beat outline**
+**Prompts (ask yourself on camera):**
 
-1. **The room** (0:00–1:30). Collectors Club exterior, floor wide, the hook.
-2. **How you get to a Top 16** (1:30–4:00). The online round-robin, said accurately. You do not need to recap every rule. If you played, say so. If you didn’t, say you are here as a pack builder who understands the chair, and film the people who did.
-3. **Felt is different** (4:00–8:00). One match sequence. Hands. Waiting. A win or a loss that is real. Cut to your grind: shipping cards, building in public, DDNYC’s IRL table if you use that memory carefully.
-4. **Lesson** (8:00–end). “You can’t screenshot this and call it showing up.” Community, then a thank-you to the people who ran the room. No invented prize list.
+- What did this room feel like compared to watching the game from my phone at home?
+- What’s the difference between this table and the work I do when nobody’s watching?
+- Who in this room didn’t expect to be here — including me?
+- If I didn’t sit in the chair, why does staying in the room still count?
+- What would I tell myself before this trip about showing up anyway?
 
-**Shots it needs**
-
-- Wynwood exterior, floor wides, one consented match, your mid-event talking head, a result or podium only if you have it.
-- Close-ups of Rise of the Pack / DDL cards that are yours or cleared.
-- Dec 6 or Dog Pod take as audio safety for the hook.
+This is not a play-by-play and not a prize recap. Do not invent what you did not see.
 
 ### Video 3 — The Dog Pod Is Proof of Work
 
-**Working title:** The Dog Pod Is Proof of Work  
-**Length:** 8–10 min  
-**Hook:** Inside the Pod, door closing or a mic going on: “They built a studio inside the event. Most people will post the party. This room is for the ones who came to work.”
+**Working title:** The Dog Pod Is Proof of Work
 
-Frame the debut honestly. Confirm on site what the Pod actually is, who can use it, and what the rules are. Do not call it a full production house if it is a corner with lights. The point stands either way: the pack put a workbench in the building, and you used it.
+**Core idea:** They put a workbench inside the party, and I’m using my phone there because the trip only works if the work comes home with me.
 
-**Beat outline**
+**Prompts (ask yourself on camera):**
 
-1. **Show the room** (0:00–1:30). Exterior, interior, you sitting down.
-2. **Why it matters** (1:30–4:30). Creators usually beg for quiet, light, and a mic at events. Proof of work is doing the take while the party is down the hall. Tie it to how you already build: sanctuary clips, Quack Journalism, packing a card, not just posting a floor price.
-3. **Do the work on camera** (4:30–7:30). A take inside the Pod that is itself useful — a piece of video 5, or a short that can live on its own. Let the viewer watch you work, not just hear you talk about work.
-4. **Lesson** (7:30–end). Faith and self-acceptance can sit lightly here: you show up as yourself, in a room built for making something, and you do not hide behind the PFP. Button: “The party is easy to post. The take is the receipt.”
+- What’s the difference between posting the party and actually sitting down to make something?
+- Why does a quiet corner with a phone feel more like proof of work than the rooftop?
+- What would I tell a creator who flew here broke and isn’t sure they belong in this room?
+- How is this the same work I already do at the sanctuary, just in a different building?
+- If most people will post the party, what am I trying to take home instead?
 
-**Dog Pod sample lines**
-
-> “This is the Dog Pod. I’m going to use the room they gave us, because the trip only works if the work comes home.”
-
-> “Proof of work for a creator is not a caption about grinding. It’s a clean take, in the building, while you still have the week in your body.”
-
-**Shots it needs**
-
-- Pod exterior and interior, your full takes, hands on the phone / mic, one shot of the welcome party just outside so the contrast is visible.
-- If the Pod is booked or blocked, build the same video from the Dec 6 hotel desk and say that’s the workbench you had. Do not pretend you filmed in the Pod.
+Confirm on site what the Pod actually is. If you cannot get in, do the same prompts at the hotel desk and say that’s the workbench you had.
 
 ### Video 4 — Why a Duck Still Flies to Sit with the Pack
 
-**Working title:** Why a Duck Still Flies to Sit with the Pack  
-**Length:** 10–15 min  
-**Hook:** Rooftop or hangover daylight, then: “A few months ago I flew to New York for this pack. I left a sanctuary in Tennessee to do it again. Here’s why a duck keeps showing up in a dog room.”
+**Working title:** Why a Duck Still Flies to Sit with the Pack
 
-This is the sanctuary-to-crypto narrative, and the DDNYC-to-Miami sequel. You already published “DDNYC Was a Movie” (Sept 7, 2026) and, three weeks after New York, “Cards Left the Event” — the eBay search-bar piece. You also asked the pack a direct question after NYC: faces or pixels, quack or hide. Miami is the second chance to answer it on camera.
+**Core idea:** I left a sanctuary in Tennessee to sit in a dog room again, because these were never two separate lives, and the rooms still matter.
 
-**Beat outline**
+**Prompts (ask yourself on camera):**
 
-1. **Two roofs** (0:00–2:00). Arlo rooftop, then a clearly labeled DDNYC still or clip from Dream Downtown / the PHD roof. “We already did this once.”
-2. **The sanctuary is not a bit** (2:00–6:00). Real birds, real care, Chief Duck Officer as a job, not a costume. Web3 work sits next to it: Ducks versus 10,000 on Solana, Doginal Dogs / Pack, Rise of the Pack, inscriptions. They were never two separate lives. You said that when you flew home from New York.
-3. **Pixels in the room** (6:00–11:00). Welcome party, championship floor, hangover faces. Community as the product. A light faith thread if it is true in the moment: gratitude, not a sermon.
-4. **Button** (11:00–end). “If you only exist in the replies, you are a spectator with a good take.” Invite the pack to the next room, and to the videos that follow.
+- What’s the difference between this and New York?
+- Why does a duck keep showing up in a dog pack?
+- What did these faces feel like compared to the PFPs I already knew?
+- What would I tell myself before I booked the first pack flight?
+- Who in this room made me curious enough to lean in, not just film?
 
-**Shots it needs**
-
-- Rooftop, Higher Ground, hangover faces, Dec 6 and Dec 9 talking heads.
-- Home sanctuary B-roll after the trip (or archive clips you already own).
-- A few DDNYC stills you already have the rights to, labeled as New York.
+You already asked the pack, after DDNYC, whether they would show their face or stay behind the PFP. Miami is a second chance to answer that on camera, as yourself.
 
 ### Video 5 — Hunter, Three Cards, and the Honest Ledger
 
-**Working title:** Hunter, Three Cards, and the Honest Ledger  
-**Length:** 8–12 min  
-**Hook:** Hands on the Hunter card, then the three auction cards, then you: “We packed this and got it to Miami. These three — Atlas, Chico, and Goji — are in a live auction. And I should tell you what this trip is actually being made from.”
+**Working title:** Hunter, Three Cards, and the Honest Ledger
 
-This is the underdog piece. Keep it adult. No account numbers, no fake urgency, no “send money” unless you later decide on a clear, separate call to action. Honesty is the stand-out. Proof of work is the Hunter card in a room far from home. The auction is a real, named product moment. The negatives are context for why the footage had to count.
+**Core idea:** I packed a Hunter card and three others to get them here, and I should say plainly that this trip is being made from the negatives — no pity, just the receipt.
 
-**Beat outline**
+**Prompts (ask yourself on camera):**
 
-1. **The object** (0:00–2:00). Hunter and extras. Shipping, packing, or unpacking — only the proof you have.
-2. **The three cards** (2:00–5:00). Atlas, Chico, Goji, one at a time. What you can truthfully say about the auction. Screen recording of the listing can be added in the edit. Do not invent bids.
-3. **The ledger** (5:00–8:30). You came anyway. The trip had to produce work. Tie it to sigma / self-acceptance without the buzzword if it feels cheap: you are not performing a richer version of yourself for the yacht.
-4. **What we take home** (8:30–end). The five videos, the shorts, the follow-ups. “The receipt is the work we ship after the week, not the photo on the deck.”
+- What did it take to get this card into this room?
+- Why am I talking about money without asking anyone to feel sorry for me?
+- What would I tell myself if I skipped this trip to stay home and “be responsible”?
+- Atlas, Chico, Goji — what do these three actually mean to the work, not the caption?
+- If the week has to pay for itself in footage, what do I still need to say out loud?
 
-**Shots it needs**
-
-- Dec 6 desk takes of all four cards (Hunter plus the three).
-- Any in-event moment where Hunter or the extras are actually in the room.
-- A second, calmer talking head at home on Dec 10, once the week is over and you are not still amped. Use that for the money section if the Miami take feels too raw or too loose.
+No account numbers. No fake urgency. If the Miami take feels too raw or too loose, answer the same prompts again at home on Dec 10, once the week is over.
 
 ---
 
-## 5. Shorts extraction map
+## 6. Shorts extraction map
 
 Every short is 15–30 seconds, vertical, hook in the first two seconds, caption burned on plus a spoken line. Cut from the long-form timeline so you are not inventing new shoots. One short can live on YouTube Shorts, TikTok, and Reels; change the caption to match the platform, not the picture.
 
@@ -345,7 +343,7 @@ Hooks are prompts. Captions stay short. On TikTok and Facebook, lean toward jour
 
 | Clip | Hook | Caption | Best first platform |
 | --- | --- | --- | --- |
-| Door / mic / you sitting down | “They built a studio inside the event.” | The Dog Pod debuts at DD Miami. We used it. | YouTube Shorts / X |
+| Door / you sitting down | “They built a studio inside the event.” | The Dog Pod debuts at DD Miami. We used it. | YouTube Shorts / X |
 | A clean in-Pod line | “The party is easy to post.” | Proof of work is a clean take, in the building. | TikTok / IG |
 | Party blurred behind, you in the Pod | “Most people will post the party.” | Quack Journalism, on site. | X |
 
@@ -370,7 +368,7 @@ Do not post the money line until you have watched it sober. If it sounds like a 
 
 ---
 
-## 6. Post-trip posting cadence
+## 7. Post-trip posting cadence
 
 Start Thursday, Dec 10, 2026, on Central Time. You will be tired. Do not dump the week in one afternoon. Do not post from the yacht or the roof in a way that burns the hook of a later video — a single still or a raw “we’re in the room” post during the event is fine. Save the shaped story for after.
 
@@ -403,7 +401,7 @@ If you only finish three long-forms, ship 1, 2, and 4 first. Those are the ones 
 
 ---
 
-## 7. The stand-out angle
+## 8. The stand-out angle
 
 Almost everyone at DD Miami will post some version of the same week: swag, rooftop, Wynwood, a yacht at night. You need those pictures too. They are not the angle.
 
@@ -420,7 +418,7 @@ DDNYC is the baseline, not the story. You already stood in the swag line at Drea
 
 ---
 
-## 8. Zero-reshoot safety
+## 9. Zero-reshoot safety
 
 You will not get this week twice. Shoot like the card in the slot is the last one.
 
@@ -434,18 +432,18 @@ You will not get this week twice. Shoot like the card in the slot is the last on
 
 **Audio**
 
-- Mic on for every line you might use. Built-in only as a backup.
-- Deadcat on the roof and the bay.
-- Clap once at the start of a take if you will sync two devices.
-- If a room is too loud, stop talking and get pictures. Record the line later in the Pod or the hotel, in the same shirt if you can. Matching clothes saves a cut.
+- Get close for every line you might use. The phone microphone is the microphone.
+- On the roof and the bay: body between you and the wind, a hand cupped around the bottom of the phone, or wait for a sheltered corner.
+- If a room is too loud, stop talking and get pictures. Record the line later in the hotel, sitting close, in the same shirt if you can. Matching clothes saves a cut.
 - Grab 10 seconds of room tone in each major space.
+- If you record a voice memo and a video separately, clap once at the start so you can line them up on the laptop.
 
 **Batteries and storage**
 
-- Charge every night. Mid-day top-up during Dec 7 (afternoon, before dinner) and Dec 8 (after Collectors Club, before you go to the dock).
+- Charge the phone and the laptop every night. Mid-day top-up during Dec 7 (afternoon, before dinner) and Dec 8 (after Collectors Club, before you go to the dock).
 - Power bank in a pocket on the yacht. You will not find a free outlet on the water.
-- Offload to the daily folder each night. When a phone hits low storage, it fails silently and you will not notice until you need a clip.
-- Back up the Dec 6 talking head before you leave the hotel on Dec 7. That take is the safety net for three videos.
+- Offload to the laptop, into that day’s folder, each night. When a phone hits low storage, it fails silently and you will not notice until you need a clip.
+- Back up the Dec 6 talking head to the laptop before you leave the hotel on Dec 7. That take is the safety net for three videos.
 
 **Capture-twice moments (if you only get one pass, you failed the week)**
 
@@ -460,15 +458,15 @@ If any one of those fails, fix it the same day. The hangover hangout and the Dec
 
 ---
 
-## 9. Low light, the yacht, and consent
+## 10. Low light, the yacht, and consent
 
 ### Rooftop and yacht
 
 - Expose for faces, not the skyline. It is better to have a slightly noisy face and a dark city than a perfect skyline and a silhouette you cannot use.
-- Lock exposure and focus on a face or a rail, then shoot short bursts. Autofocus will hunt in moving lights.
-- Do not use a strobe in someone’s eyes, or a bright screen pointed at a table during play.
-- Wind: body between the wind and the mic, deadcat on, record a backup line later.
-- Motion: two hands on the phone, or the phone on a rail. No walking-and-talking on a moving deck.
+- Lock exposure and focus on a face or a rail, then shoot short bursts. Autofocus will hunt in moving lights. On most phones, tap and hold the face until AE/AF lock appears.
+- Do not use the flash in someone’s eyes, or a bright screen pointed at a table during play.
+- Wind: body between the wind and the phone, a hand cupped around the mic holes at the bottom, and a backup line recorded later in the hotel if the take is noisy.
+- Motion: two hands on the phone, or the phone braced on a rail. No walking-and-talking on a moving deck.
 - Spray and drinks: zip bag between shots. Wipe the lens more often than you think.
 - If security or a host says cameras down, cameras go down. Get the stills they allow, and write a voice memo outside.
 
@@ -493,7 +491,7 @@ Kids, if any are present: do not feature them.
 
 ---
 
-## 10. Facts, unknowns, and copy rules
+## 11. Facts, unknowns, and copy rules
 
 **Used from the trip brief, and treated as given:** dates and blocks above; Higher Ground at the Arlo Hotel; Dog Pod as an on-site creator studio debuting at the event; Rip & Sip at Collectors Club in Wynwood doubling as the DDL Miami Championship, Top 16 from an online round-robin, major prizes unspecified; Dogs at Sea aboard The Vessel on Biscayne Bay, boarding 7–8pm, voyage 8pm–midnight; Hangover Hangout 9am–12pm on Dec 9; your roles and projects as listed; Hunter plus extras packed / shipped; live auction of Atlas, Chico, and Goji; the financial-negatives context; the marina-to-yacht concept, to be told in your own words.
 
