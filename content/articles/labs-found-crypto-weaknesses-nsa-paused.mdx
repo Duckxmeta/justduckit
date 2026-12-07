@@ -1,0 +1,46 @@
+---
+title: "The Labs Found the Weaknesses. The NSA Asked Them to Stop Looking."
+date: "2026-12-07"
+description: "OpenAI and Anthropic confirmed unreleased models found mathematical weaknesses in internet cryptography. The NSA asked the labs to pause the research. For builders who also keep animals, the stack under the wallets and the sites just got a harder deadline."
+category: "AI & Tech"
+readTime: "7 min read"
+image: "/media/own-the-software-fire-the-tabs.jpg"
+---
+
+On Saturday the two biggest U.S. frontier labs put out a joint statement. Researchers at OpenAI and at Anthropic, working separately on models that have not been released, found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics. They have always been there. The models surfaced them.
+
+The companies reported the findings to the government months ago. The NSA referred to them on December 2 when it told owners of national security systems to accelerate the move to post-quantum cryptography immediately. OpenAI and Anthropic said the findings do not touch NIST’s post-quantum standards and are not an immediate threat to the public. They are not publishing the methods or the exact timelines. They are restricting access to the findings and adding safeguards so their own models cannot help develop new attacks on the crypto already in wide use.
+
+They are also pulling their own migration forward. What had been a multi-year project is now targeted for the first half of 2027, with critical systems earlier.
+
+## The pause
+
+Reuters reported over the weekend that the NSA is weighing broader restrictions on AI-powered cryptography research. Security clearances for some of the work. Limits on what commercial models can probe. A first look for the agency at significant findings. Google, OpenAI, and Anthropic have already paused the research at the NSA’s request. Anthropic had been paused since October. The others followed last month.
+
+The joint statement from the labs is careful. It notes that American labs are not the only ones doing this work. Slowing legitimate research will not stop adversaries from making the same discoveries. Shafi Goldwasser, the Turing Award cryptographer, made a similar point in public this week.
+
+That is the concrete thing that happened. Unreleased models found real weaknesses in the math. The government was told. The labs confirmed it publicly. Then the research stopped at the request of the NSA while the agency figures out the rules.
+
+## Why a builder cares
+
+We run sites, wallets, payment flows, and the agent tools that touch all of them. The cryptography underneath those systems is the part that was supposed to be boring and solid. Now two of the labs that ship the models we use have said their unreleased systems found weaknesses in it, and they will not say which algorithms or how deep the break is.
+
+Public speculation has pointed at 256-bit elliptic curves. Browser makers have already set dates to stop trusting certain P-256 keys. Bitcoin and most other chains sit on curves in that size class. Some analysts note that many Bitcoin addresses still hide the public key until spend, which buys time. Others flag Groth16 proofs on BN254 as a sharper risk because a break there can affect an entire system, not just one key. None of that is confirmed by the labs. They have stayed silent on the specifics.
+
+What is confirmed is the timeline. The labs are moving their own systems to post-quantum standards by mid-2027. The NSA wants national security systems to move faster than the old 2030 deadlines. Browser and cloud vendors are already publishing dates. For anyone shipping code that will still be in production in eighteen months, the migration is no longer a future item.
+
+## The rules are changing under the models
+
+This is also a rules change for the tools. Frontier models are now capable enough that testing them includes looking for cryptographic weaknesses. The labs treat that as responsible practice: find the problems before the models ship, give defenders time. The government is treating the same capability as something that needs clearances, first-look rights, and pauses.
+
+We are not a lab. We do not train frontier models. We do use them to write code, review pull requests, and run the small automations that keep the sanctuary site and the business sites from falling over. If the commercial APIs start refusing certain classes of cryptographic questions, or if the models we can call are deliberately limited on this topic, that shows up in the day-to-day work. It also shows up in the open-weight models that independent teams can still run. Those are not paused by the NSA request. The gap between what the closed labs will let their models do and what an open model on a local box will do just got wider on this particular surface.
+
+## What we are not doing
+
+We are not claiming any wallet is broken tomorrow. The labs and the government have both said the findings are not an immediate threat. We are not inventing which algorithms are affected. We are not treating a Reuters report about a pause as the final rule set. The rules are still being written.
+
+What we are doing is treating the public confirmation as a signal. The math that underpins the stacks we build on was stress-tested by models that are not yet public. The people who found the problems are now under pressure to stop looking, at least for a while. The migration dates that used to live in 2030 slides have moved into the next eighteen months for the labs themselves.
+
+For a builder who also keeps animals, the practical read is simple. The same systems that take a tip for the sanctuary or route a payment for a local client sit on this cryptography. The models we use to ship the next feature just demonstrated they can find weaknesses in it. The response from the government is to slow the American labs while the rest of the world keeps working. That is the environment we are building in this morning.
+
+The statement is here if you want the primary source: [OpenAI and Anthropic joint statement](https://openai.com/index/joint-statement-recent-advances-cryptography/). The NSA advisory from December 2 is the other anchor. Everything else is still moving.
