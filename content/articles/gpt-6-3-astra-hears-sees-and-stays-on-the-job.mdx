@@ -1,0 +1,46 @@
+---
+title: "GPT-6.3 Astra Hears, Sees, and Stays on the Job"
+date: "2026-12-12"
+description: "OpenAI shipped GPT-6.3 Astra with native audio and video understanding plus a persistent mode that can run a single task for hours or more than a day. For builders who also keep animals, the shift is from chat to workers that can finish."
+category: "Tech"
+readTime: "7 min read"
+image: "/media/gpt-6-3-astra-placeholder.jpg"
+---
+
+OpenAI put GPT-6.3 Astra in front of people on December 11. It is the new flagship for ChatGPT and Codex. The API name is gpt-6.3-astra. Pricing stayed the same as the previous Astra: $8 per million input tokens, $40 per million output. Plus, Pro, and Business users get three times the usage they had on 6.2.
+
+The two changes that matter are not the score tables. For the first time in the Astra line the model takes sound and motion directly as tokens. And it gained a persistent mode that can stay on one request for hours, sometimes more than a day.
+
+## What native audio and video actually changes
+
+Until yesterday most frontier models still needed a side tool to turn speech into a transcript or a video into a handful of still frames. Tone, background noise, overlapping talk, and anything that only exists as movement got stripped out before the model ever saw it. Astra now keeps those signals in the token stream. It can hear a change in voice, catch a sound off-camera, and line that up with what is happening on screen. It can also pack video frames together so the token count stays lower, then decide to revisit a few seconds at a higher frame rate if it needs the detail.
+
+On LVBench, which asks questions about hour-long videos, OpenAI reported 90.6 percent at an estimated $0.26 per answer versus 89.5 percent at $5.11 for the prior model. The accuracy bump is small. The cost drop is not. That is the practical number for anyone who has been avoiding long recordings because the bill or the friction was too high.
+
+Early partner notes in the launch post point at the same place: creative and marketing teams that need to catch a label moving past the camera, voice-agent builders who need pronunciation and tone checked against the actual audio, and anyone who has been stuck with transcript-only evals that miss talk-overs and silence. The pipeline gets simpler. You hand it the file. It reasons over the file.
+
+## Persistent mode is the agent clock
+
+Persistent mode lives in Codex and in the Responses API. You set a deadline (the only value OpenAI is taking right now is 24 hours), attach the hosted clock tool, and leave ordinary reasoning effort unset. The model then has time to try approaches, check its own work, and try again. On an internal set of hard open math problems it scored 78.5 percent with the longer clock versus 67.3 percent at max standard effort. On a kernel-generation task for custom AI hardware the numbers moved from 60.8 percent to 76.5 percent.
+
+That is not magic. It is the same model given permission to keep working instead of being cut off when the context window or the effort budget ends. For a builder the difference is whether a migration, a multi-file refactor, a research pass, or a long debug loop has to be chopped into human-managed turns or can be left to run while you do the other half of the day.
+
+OpenAI also said serving speeds for both standard and fast modes are up 25 percent, and that at medium effort the model sits at the top of their reported tables while staying cheaper per task than the Claude and Gemini numbers they published. Every one of those numbers is their own measurement. Independent benches will show the usual gaps. The direction is clear enough: longer jobs, lower cost per finished unit, and the ability to take the raw recording instead of the cleaned summary.
+
+## Why it lands for people who build and also keep animals
+
+We run a sanctuary. That means the day already has animals that do not care about model launches, weather that moves on its own schedule, and a long list of physical jobs that still need a human. The useful AI is the one that can take a chunk of the digital side and finish it without us sitting in the chair the whole time.
+
+Native audio and video means a security camera feed, a phone recording of a vet call, or a video walkthrough of a broken gate can go in as-is. Persistent mode means the model can stay on a documentation pass, a code change that touches the booking site, or a research sweep on feed prices while the rest of the morning happens outside. The three-times usage bump and the unchanged API price make it more realistic to try those longer runs without treating every experiment like a special budget line.
+
+None of that replaces the hands-on work. A duck still needs water, a predator still needs a fence that is actually fixed, and a new intake still needs eyes that can see the bird. What changes is how much of the surrounding paperwork, tool-building, and record-keeping can be handed off without the handoff becoming another full-time job.
+
+## The part that still needs proof
+
+Launch posts always look clean. The real test is whether the native perception holds up on noisy barn audio or a shaky phone video of a repair, and whether persistent mode actually finishes a useful task instead of wandering for twenty hours and returning something that still needs a full rewrite. OpenAI tightened some cybersecurity restrictions because the model is also better at turning findings into working exploits. That is the other side of longer, more capable agents: the same extra time that helps a legitimate job also helps the wrong one if the guardrails are thin.
+
+For now the concrete move is simple. The model is rolling out in ChatGPT and Codex for paid users and is live in the API. Persistent mode is in beta in the Responses API and can be switched on in Codex settings. The price did not go up. The usage allowance for most paid ChatGPT plans went up. The inputs it can take without a preprocessing step got wider.
+
+If you are already building agents that need to hear a conversation or watch a process, or if you have been chopping long jobs into short turns because the model kept stopping, this is the release that removes two of those frictions at once. The rest still has to be measured on your own work.
+
+Sources: OpenAI launch post, December 11, 2026; coverage from MacRumors, The New Stack, and others the same day.
