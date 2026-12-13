@@ -6,35 +6,35 @@ export default function Home() {
     {
       icon: MapPin,
       title: "Travel",
-      body: "Place-based films and stories from the road.",
+      body: "Place-based films. The road, the stories, the ground-level work.",
       href: "/travel",
       cta: "See the travel",
     },
     {
       icon: Feather,
       title: "Retreat",
-      body: "Duck retreat opportunities and the Decent Ducks sanctuary.",
+      body: "Authentic camping and retreat experiences. Rebuild relationships with yourself and others.",
       href: "/retreat",
-      cta: "About the retreat",
+      cta: "The retreat",
     },
     {
       icon: Sunrise,
       title: "Morning",
-      body: "Daily Awakening Alpha with Vee. 7am–9am EST.",
+      body: "Daily Awakening Alpha with Vee. 7am–9am EST. Start the day locked in.",
       href: "/morning",
       cta: "Join the morning",
     },
     {
       icon: Cpu,
       title: "Zen",
-      body: "USSI systems, Arsenal, and the AI Pioneer Program.",
+      body: "USSI systems that save time. Arsenal. AI Pioneer Program.",
       href: "/zen",
-      cta: "Learn about Zen",
+      cta: "The systems",
     },
     {
       icon: Users,
       title: "Doginal Dogs",
-      body: "Community, CSN, and event links.",
+      body: "The community, the events, the network that scales the work.",
       href: "/doginaldogs",
       cta: "The pack",
     },
@@ -54,28 +54,29 @@ export default function Home() {
 
       <div className="mx-auto max-w-5xl px-6 py-16 sm:py-24 lg:px-8">
         <div className="text-center max-w-2xl mx-auto space-y-5">
+          <p className="text-sm font-mono uppercase tracking-widest text-primary">Chief Duck Officer</p>
           <h1 className="text-4xl font-extrabold tracking-tight sm:text-5xl text-foreground">
-            Travel, retreat, and the work
+            Authentic retreats. Real care. Better relationships.
           </h1>
           <p className="text-base sm:text-lg leading-relaxed text-foreground font-medium">
-            Place-based films. A real sanctuary and retreat. Daily morning Spaces. Systems that save time. The pack.
+            Place-based films from the road. Sanctuary and camping experiences that rebuild how you relate to yourself and the people around you. Daily morning Spaces. Systems that cut the noise. The pack that makes it scale.
           </p>
           <p className="text-sm text-muted-foreground">
-            Based in Tennessee. Open to the road.
+            Based in Tennessee. Available wherever the work is.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
             <Link
-              href="/travel"
+              href="/retreat"
               className="flex items-center gap-2 rounded-xl bg-primary text-black font-semibold text-sm px-5 py-3 hover:bg-primary-hover transition cursor-pointer"
             >
-              <span>Travel</span>
+              <span>The retreat</span>
               <ArrowRight className="h-4 w-4" />
             </Link>
             <Link
-              href="/morning"
+              href="/travel"
               className="text-sm font-medium text-muted-foreground hover:text-foreground underline-offset-4 hover:underline"
             >
-              Morning show
+              Travel films
             </Link>
           </div>
         </div>
@@ -100,7 +101,7 @@ export default function Home() {
 
         <div className="mt-16 border-t border-border/50 pt-10 max-w-2xl mx-auto text-sm text-muted-foreground leading-relaxed text-center">
           <p>
-            Films from the road. Care for the animals. Morning Spaces with Vee. Systems that work. The community that got us here.
+            Chief Duck Officer. The ground for mental clarity, real connection, and care that doesn’t perform.
           </p>
         </div>
       </div>
