@@ -12,12 +12,12 @@ export default function Navbar() {
 
   const navigation = [
     { name: "Home", href: "/" },
-    { name: "Featured", href: "/featured" },
-    { name: "History", href: "/history" },
+    { name: "Travel", href: "/travel" },
+    { name: "Retreat", href: "/retreat" },
+    { name: "Morning", href: "/morning" },
+    { name: "Zen", href: "/zen" },
+    { name: "Dogs", href: "/doginaldogs" },
     { name: "About", href: "/about" },
-    { name: "Duck", href: "/duck" },
-    { name: "Automations", href: "/work" },
-    { name: "Articles", href: "/articles" },
   ];
 
   return (
