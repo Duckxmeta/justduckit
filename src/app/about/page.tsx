@@ -3,7 +3,7 @@ import Image from "next/image";
 
 export const metadata: Metadata = {
   title: "About",
-  description: "How Kyle Kinkin (Duck) started online, built with the pack, and focused on helping others and animals.",
+  description: "Chief Duck Officer. Authentic retreats and sanctuary work that rebuild relationships with yourself and others.",
   alternates: { canonical: "https://justduckit.xyz/about" },
 };
 
@@ -15,30 +15,30 @@ export default function About() {
           <div className="relative h-40 w-40 overflow-hidden rounded-2xl border border-border shrink-0">
             <Image
               src="/media/kyle-bandit-sanctuary.jpg"
-              alt="Kyle Kinkin"
+              alt="Chief Duck Officer"
               fill
               className="object-cover object-top"
               sizes="160px"
             />
           </div>
           <div className="space-y-2">
-            <h1 className="text-4xl font-extrabold tracking-tight text-foreground">About</h1>
+            <h1 className="text-4xl font-extrabold tracking-tight text-foreground">Chief Duck Officer</h1>
             <p className="text-muted-foreground">Kyle Kinkin · Duck · @Ducksonx</p>
           </div>
         </div>
 
         <div className="space-y-4 text-muted-foreground leading-relaxed">
           <p>
-            Started online making content and learning in public. The ducks came first — real animals that needed care — and that turned into Decent Ducks, both the sanctuary and the on-chain project.
+            Chief Duck Officer holds the market for authentic retreat and camping experiences that rebuild relationships — with yourself and with the people around you.
           </p>
           <p>
-            The Doginal Dogs community opened the next door. Partnerships, events, Spaces, and people who show up. That network made the work bigger than one person could carry alone.
+            The work started with the animals. Domestic ducks that needed real care turned into Decent Ducks Sanctuary. That same ground became the place for people who need the same thing: time away from the noise, hands in the work, and conversations that matter.
           </p>
           <p>
-            The through-line is the same: help where you can. Animals that get dumped. People trying to build. Places worth filming. Systems that save time instead of adding noise.
+            The Doginal Dogs community scaled it. Events, Spaces, and a network that shows up. The films document the places. The systems cut the busywork. The through-line stays the same: better relationships, clearer head, real care.
           </p>
           <p>
-            Based in Tennessee. On the road when the work is. Still learning. Still building.
+            Based in Tennessee. Available on the road. The position is held.
           </p>
         </div>
       </div>
