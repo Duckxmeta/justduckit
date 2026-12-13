@@ -1,40 +1,42 @@
 import Link from "next/link";
-import { ArrowRight, MapPin, Feather, Briefcase } from "lucide-react";
-import { getAllArticles } from "@/lib/articles";
-
-function formatDate(d: string) {
-  if (!d) return "";
-  const date = new Date(d);
-  if (isNaN(date.getTime())) return d;
-  return date.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
-}
+import { ArrowRight, MapPin, Feather, Sunrise, Cpu, Users } from "lucide-react";
 
 export default function Home() {
-  const articles = getAllArticles();
-  const historyArticles = articles.filter((a) => a.category?.toLowerCase().includes("history") || a.category?.toLowerCase().includes("local")).slice(0, 3);
-  const recentArticles = articles.slice(0, 4);
-
   const paths = [
     {
       icon: MapPin,
-      title: "Places & Stories",
-      body: "Short films about real places. The fuller story lives here.",
-      href: "/history",
-      cta: "See the places",
+      title: "Travel",
+      body: "Place-based films and stories from the road.",
+      href: "/travel",
+      cta: "See the travel",
     },
     {
       icon: Feather,
-      title: "Sanctuary",
-      body: "Decent Ducks. Real animals, real care, the origin that started the work.",
-      href: "/duck",
-      cta: "About the sanctuary",
+      title: "Retreat",
+      body: "Duck retreat opportunities and the Decent Ducks sanctuary.",
+      href: "/retreat",
+      cta: "About the retreat",
     },
     {
-      icon: Briefcase,
-      title: "Web & Systems",
-      body: "Custom sites and simple automations. Practical help when you need it.",
-      href: "/work",
-      cta: "Get a custom plan",
+      icon: Sunrise,
+      title: "Morning",
+      body: "Daily Awakening Alpha with Vee. 7am–9am EST.",
+      href: "/morning",
+      cta: "Join the morning",
+    },
+    {
+      icon: Cpu,
+      title: "Zen",
+      body: "USSI systems, Arsenal, and the AI Pioneer Program.",
+      href: "/zen",
+      cta: "Learn about Zen",
+    },
+    {
+      icon: Users,
+      title: "Doginal Dogs",
+      body: "Community, CSN, and event links.",
+      href: "/doginaldogs",
+      cta: "The pack",
     },
   ];
 
@@ -53,32 +55,32 @@ export default function Home() {
       <div className="mx-auto max-w-5xl px-6 py-16 sm:py-24 lg:px-8">
         <div className="text-center max-w-2xl mx-auto space-y-5">
           <h1 className="text-4xl font-extrabold tracking-tight sm:text-5xl text-foreground">
-            Places, stories, and the work behind them
+            Travel, retreat, and the work
           </h1>
           <p className="text-base sm:text-lg leading-relaxed text-foreground font-medium">
-            Short films about real places. The fuller story lives here. The sanctuary, the content, and practical systems all come from the same path.
+            Place-based films. A real sanctuary and retreat. Daily morning Spaces. Systems that save time. The pack.
           </p>
           <p className="text-sm text-muted-foreground">
-            Based in Tennessee. Open to wherever the work goes.
+            Based in Tennessee. Open to the road.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
             <Link
-              href="/history"
+              href="/travel"
               className="flex items-center gap-2 rounded-xl bg-primary text-black font-semibold text-sm px-5 py-3 hover:bg-primary-hover transition cursor-pointer"
             >
-              <span>Places & stories</span>
+              <span>Travel</span>
               <ArrowRight className="h-4 w-4" />
             </Link>
             <Link
-              href="/work"
+              href="/morning"
               className="text-sm font-medium text-muted-foreground hover:text-foreground underline-offset-4 hover:underline"
             >
-              Websites & systems
+              Morning show
             </Link>
           </div>
         </div>
 
-        <div className="mt-16 grid grid-cols-1 sm:grid-cols-3 gap-4">
+        <div className="mt-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
           {paths.map((p) => {
             const Icon = p.icon;
             return (
@@ -96,53 +98,9 @@ export default function Home() {
           })}
         </div>
 
-        {historyArticles.length > 0 && (
-          <div className="mt-16">
-            <div className="flex items-baseline justify-between border-b border-border pb-3 mb-6">
-              <h2 className="text-lg font-bold text-foreground">Places & stories</h2>
-              <Link href="/history" className="text-sm font-semibold text-primary hover:underline">
-                All places
-              </Link>
-            </div>
-            <div className="divide-y divide-border/60">
-              {historyArticles.map((article) => (
-                <Link key={article.slug} href={`/articles/${article.slug}`} className="group block py-5">
-                  <div className="text-xs font-mono text-muted-foreground mb-1">
-                    <span className="text-primary">{article.category}</span>
-                    {article.date && <span> · {formatDate(article.date)}</span>}
-                  </div>
-                  <h3 className="text-base font-semibold text-foreground group-hover:text-primary">{article.title}</h3>
-                  <p className="text-sm text-muted-foreground mt-1 line-clamp-2">{article.description}</p>
-                </Link>
-              ))}
-            </div>
-          </div>
-        )}
-
-        <div className="mt-16">
-          <div className="flex items-baseline justify-between border-b border-border pb-3 mb-6">
-            <h2 className="text-lg font-bold text-foreground">Latest</h2>
-            <Link href="/articles" className="text-sm font-semibold text-primary hover:underline">
-              View all
-            </Link>
-          </div>
-          <div className="divide-y divide-border/60">
-            {recentArticles.map((article) => (
-              <Link key={article.slug} href={`/articles/${article.slug}`} className="group block py-5">
-                <div className="text-xs font-mono text-muted-foreground mb-1">
-                  <span className="text-primary">{article.category}</span>
-                  {article.date && <span> · {formatDate(article.date)}</span>}
-                </div>
-                <h3 className="text-base font-semibold text-foreground group-hover:text-primary">{article.title}</h3>
-                <p className="text-sm text-muted-foreground mt-1 line-clamp-2">{article.description}</p>
-              </Link>
-            ))}
-          </div>
-        </div>
-
         <div className="mt-16 border-t border-border/50 pt-10 max-w-2xl mx-auto text-sm text-muted-foreground leading-relaxed text-center">
           <p>
-            Films, the sanctuary, and practical systems. Based in Tennessee, open to the work wherever it goes.
+            Films from the road. Care for the animals. Morning Spaces with Vee. Systems that work. The community that got us here.
           </p>
         </div>
       </div>
