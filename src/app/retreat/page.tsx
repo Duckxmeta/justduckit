@@ -4,27 +4,30 @@ import { ArrowRight } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "Retreat",
-  description: "Duck retreat opportunities and the Decent Ducks sanctuary. Real animal care and time on the land.",
+  description: "Authentic retreat and camping experiences with Chief Duck Officer. Rebuild relationships with yourself and others through nature, care, and real time on the land.",
   alternates: { canonical: "https://justduckit.xyz/retreat" },
 };
 
 export default function Retreat() {
   return (
     <div className="mx-auto max-w-3xl px-6 py-16 sm:py-24">
-      <div className="space-y-6">
+      <div className="space-y-8">
         <h1 className="text-4xl font-extrabold tracking-tight text-foreground">Retreat</h1>
         <p className="text-lg text-muted-foreground leading-relaxed">
-          Opportunities to visit and time with the animals. Decent Ducks is a real sanctuary for domestic ducks and other birds that need care.
+          Authentic time on the land. Camping and retreat experiences designed to rebuild relationships — with yourself, with others, and with the animals that share the space.
         </p>
         <p className="text-muted-foreground leading-relaxed">
-          The retreat side is still forming. The sanctuary work is ongoing. Care, education, and a place that doesn’t dump the ones that can’t make it on their own.
+          Chief Duck Officer holds the ground for mental clarity and real connection. No performance. Just the work of being present: care for the sanctuary residents, quiet around the water, and conversations that don’t need an audience.
+        </p>
+        <p className="text-muted-foreground leading-relaxed">
+          Decent Ducks is the ongoing sanctuary. The retreat side is the invitation to join it for a stretch — to slow down, reset, and leave with better relationships than you arrived with.
         </p>
         <div className="pt-4 flex flex-wrap gap-4">
           <a href="https://adoptaduck.org" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 text-sm font-semibold text-primary hover:underline">
-            Decent Ducks / adoptaduck.org <ArrowRight className="h-4 w-4" />
+            Decent Ducks Sanctuary <ArrowRight className="h-4 w-4" />
           </a>
           <Link href="/duck" className="inline-flex items-center gap-2 text-sm font-semibold text-primary hover:underline">
-            More on the sanctuary <ArrowRight className="h-4 w-4" />
+            Sanctuary details <ArrowRight className="h-4 w-4" />
           </Link>
         </div>
       </div>
