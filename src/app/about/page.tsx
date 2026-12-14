@@ -27,6 +27,16 @@ export default function About() {
           </div>
         </div>
 
+        <div className="relative aspect-[4/5] max-w-md mx-auto overflow-hidden rounded-2xl border border-border">
+          <Image
+            src="/media/Duck-dog.jpeg"
+            alt="Duck with dog"
+            fill
+            className="object-cover"
+            sizes="(max-width: 768px) 100vw, 448px"
+          />
+        </div>
+
         <div className="space-y-4 text-muted-foreground leading-relaxed">
           <p>
             Chief Duck Officer holds the market for authentic retreat and camping experiences that rebuild relationships — with yourself and with the people around you.
