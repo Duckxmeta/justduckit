@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import { ArrowRight } from "lucide-react";
 
 export const metadata: Metadata = {
@@ -10,11 +11,34 @@ export const metadata: Metadata = {
 export default function DoginalDogs() {
   return (
     <div className="mx-auto max-w-3xl px-6 py-16 sm:py-24">
-      <div className="space-y-8">
-        <h1 className="text-4xl font-extrabold tracking-tight text-foreground">Doginal Dogs</h1>
-        <p className="text-lg text-muted-foreground leading-relaxed">
-          The pack that got us further. Events, Spaces, and the community that shows up.
-        </p>
+      <div className="space-y-10">
+        <div className="relative aspect-[16/9] max-w-md mx-auto overflow-hidden rounded-2xl border border-border bg-black">
+          <Image
+            src="/media/ddlogo.png"
+            alt="Doginal Dogs"
+            fill
+            className="object-contain p-8"
+            sizes="(max-width: 768px) 100vw, 448px"
+            priority
+          />
+        </div>
+
+        <div className="space-y-6">
+          <h1 className="text-4xl font-extrabold tracking-tight text-foreground">Doginal Dogs</h1>
+          <p className="text-lg text-muted-foreground leading-relaxed">
+            The pack that got us further. Events, Spaces, and the community that shows up.
+          </p>
+        </div>
+
+        <div className="relative aspect-[4/5] max-w-md mx-auto overflow-hidden rounded-2xl border border-border">
+          <Image
+            src="/media/DDLtounrey.jpeg"
+            alt="Doginal Dogs Legends tournament"
+            fill
+            className="object-cover"
+            sizes="(max-width: 768px) 100vw, 448px"
+          />
+        </div>
 
         <section className="space-y-3">
           <h2 className="text-xl font-semibold text-foreground">Official sites</h2>
