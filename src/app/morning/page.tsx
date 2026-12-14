@@ -45,6 +45,16 @@ export default function Morning() {
             </p>
           </div>
         </div>
+
+        <div className="relative aspect-[4/5] max-w-md mx-auto overflow-hidden rounded-2xl border border-border">
+          <Image
+            src="/media/morning-cartoon.jpg"
+            alt="Vee and Duck cartoon"
+            fill
+            className="object-cover"
+            sizes="(max-width: 768px) 100vw, 448px"
+          />
+        </div>
       </div>
     </div>
   );
