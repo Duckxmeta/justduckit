@@ -38,6 +38,33 @@ export default function Retreat() {
         </div>
 
         <div className="space-y-4">
+          <h2 className="text-2xl font-bold tracking-tight text-foreground">On the land</h2>
+          <p className="text-muted-foreground leading-relaxed">
+            The actual residents. Bandit, Moxie, and the rest of the flock.
+          </p>
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div className="relative aspect-[4/5] overflow-hidden rounded-2xl border border-border">
+              <Image
+                src="/media/Bandit-Moxie.jpeg"
+                alt="Bandit and Moxie"
+                fill
+                className="object-cover"
+                sizes="(max-width: 640px) 100vw, 384px"
+              />
+            </div>
+            <div className="relative aspect-[4/5] overflow-hidden rounded-2xl border border-border">
+              <Image
+                src="/media/DucksIRL.jpeg"
+                alt="Ducks at the sanctuary"
+                fill
+                className="object-cover"
+                sizes="(max-width: 640px) 100vw, 384px"
+              />
+            </div>
+          </div>
+        </div>
+
+        <div className="space-y-4">
           <h2 className="text-2xl font-bold tracking-tight text-foreground">Spring Retreat 2027</h2>
           <p className="text-muted-foreground leading-relaxed">
             Dogs & Ducks Lake Retreat. The ticket for the next one.
