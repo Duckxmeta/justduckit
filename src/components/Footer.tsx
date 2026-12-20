@@ -89,6 +89,7 @@ export default function Footer() {
                   <li><Link href="/zen" className="text-sm text-muted-foreground hover:text-foreground transition-colors">Zen</Link></li>
                   <li><Link href="/doginaldogs" className="text-sm text-muted-foreground hover:text-foreground transition-colors">Dogs</Link></li>
                   <li><Link href="/about" className="text-sm text-muted-foreground hover:text-foreground transition-colors">About</Link></li>
+                  <li><Link href="/support" className="text-sm text-muted-foreground hover:text-foreground transition-colors">Support</Link></li>
                 </ul>
               </nav>
               <nav aria-label="Footer Projects" className="mt-8 md:mt-0">
@@ -120,7 +121,7 @@ export default function Footer() {
                 <a href="mailto:duck@justduckit.xyz" className="text-primary hover:underline font-semibold">duck@justduckit.xyz</a>
               </p>
               <p className="mt-3 text-sm text-muted-foreground leading-relaxed">
-                Daily Space and affiliations live on the main pages above.
+                <Link href="/support" className="text-primary hover:underline font-semibold">Ways to support</Link>
               </p>
             </div>
           </div>
