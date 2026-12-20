@@ -1,45 +1,7 @@
 import Link from "next/link";
-import { ArrowRight, MapPin, Feather, Sunrise, Cpu, Users } from "lucide-react";
+import { ArrowRight, MapPin, Feather, Sunrise, Cpu, Users, Heart } from "lucide-react";
 
 export default function Home() {
-  const paths = [
-    {
-      icon: MapPin,
-      title: "Travel",
-      body: "Place-based films. The road, the stories, the ground-level work.",
-      href: "/travel",
-      cta: "See the travel",
-    },
-    {
-      icon: Feather,
-      title: "Retreat",
-      body: "Authentic camping and retreat experiences. Rebuild relationships with yourself and others.",
-      href: "/retreat",
-      cta: "The retreat",
-    },
-    {
-      icon: Sunrise,
-      title: "Morning",
-      body: "Daily Awakening Alpha with Vee. 7am–9am EST. Start the day locked in.",
-      href: "/morning",
-      cta: "Join the morning",
-    },
-    {
-      icon: Cpu,
-      title: "Zen",
-      body: "USSI systems that save time. Arsenal. AI Pioneer Program.",
-      href: "/zen",
-      cta: "The systems",
-    },
-    {
-      icon: Users,
-      title: "Doginal Dogs",
-      body: "The community, the events, the network that scales the work.",
-      href: "/doginaldogs",
-      cta: "The pack",
-    },
-  ];
-
   return (
     <div className="relative isolate overflow-hidden min-h-screen">
       <div className="absolute inset-x-0 top-[-10rem] -z-10 transform-gpu overflow-hidden blur-3xl sm:top-[-20rem]">
@@ -53,56 +15,119 @@ export default function Home() {
       </div>
 
       <div className="mx-auto max-w-5xl px-6 py-16 sm:py-24 lg:px-8">
+        {/* Hero */}
         <div className="text-center max-w-2xl mx-auto space-y-5">
           <p className="text-sm font-mono uppercase tracking-widest text-primary">Chief Duck Officer</p>
           <h1 className="text-4xl font-extrabold tracking-tight sm:text-5xl text-foreground">
-            Authentic retreats. Real care. Better relationships.
+            Travel content creator. Strong Doginal Dogs affiliation.
           </h1>
           <p className="text-base sm:text-lg leading-relaxed text-foreground font-medium">
-            Place-based films from the road. Sanctuary and camping experiences that rebuild how you relate to yourself and the people around you. Daily morning Spaces. Systems that cut the noise. The pack that makes it scale.
+            This is the hub. Daily morning Spaces, place-based films, the sanctuary, the retreat, and the affiliations that support the work.
           </p>
           <p className="text-sm text-muted-foreground">
-            Based in Tennessee. Available wherever the work is.
+            Consistent daily Spaces are the best way to follow along or join.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
             <Link
-              href="/retreat"
+              href="/morning"
               className="flex items-center gap-2 rounded-xl bg-primary text-black font-semibold text-sm px-5 py-3 hover:bg-primary-hover transition cursor-pointer"
             >
-              <span>The retreat</span>
+              <span>Join the morning Space</span>
               <ArrowRight className="h-4 w-4" />
             </Link>
             <Link
-              href="/travel"
+              href="#affiliations"
               className="text-sm font-medium text-muted-foreground hover:text-foreground underline-offset-4 hover:underline"
             >
-              Travel films
+              Explore the hub
             </Link>
           </div>
         </div>
 
-        <div className="mt-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-          {paths.map((p) => {
-            const Icon = p.icon;
-            return (
-              <Link key={p.title} href={p.href} className="block">
-                <div className="rounded-2xl border border-border p-5 space-y-2 h-full hover:border-primary/40 transition">
-                  <Icon className="h-5 w-5 text-primary" />
-                  <h2 className="text-base font-semibold text-foreground">{p.title}</h2>
-                  <p className="text-sm text-muted-foreground leading-relaxed">{p.body}</p>
-                  <span className="text-sm font-semibold text-primary inline-flex items-center gap-1">
-                    {p.cta} <ArrowRight className="h-3 w-3" />
-                  </span>
-                </div>
-              </Link>
-            );
-          })}
+        {/* Morning Space — primary ongoing */}
+        <section className="mt-16 max-w-2xl mx-auto text-center space-y-4">
+          <Sunrise className="h-6 w-6 text-primary mx-auto" />
+          <h2 className="text-2xl font-bold text-foreground">Daily morning Space</h2>
+          <p className="text-muted-foreground leading-relaxed">
+            Awakening Alpha with Vee. 7am–9am EST every day on CSN. Current events, a personal touch, and love. The most consistent way to show up with the brand.
+          </p>
+          <Link href="/morning" className="inline-flex items-center gap-1 text-sm font-semibold text-primary hover:underline">
+            Full details <ArrowRight className="h-4 w-4" />
+          </Link>
+        </section>
+
+        {/* Retreat */}
+        <section className="mt-12 max-w-2xl mx-auto text-center space-y-4">
+          <Feather className="h-6 w-6 text-primary mx-auto" />
+          <h2 className="text-2xl font-bold text-foreground">Retreat</h2>
+          <p className="text-muted-foreground leading-relaxed">
+            Last spring’s pilot had strong results and real demand from the community. This year is the official first kickoff for more people. Authentic time on the land to rebuild relationships with yourself and others.
+          </p>
+          <Link href="/retreat" className="inline-flex items-center gap-1 text-sm font-semibold text-primary hover:underline">
+            The retreat <ArrowRight className="h-4 w-4" />
+          </Link>
+        </section>
+
+        {/* Affiliations grid */}
+        <div id="affiliations" className="mt-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          <Link href="/travel" className="block">
+            <div className="rounded-2xl border border-border p-5 space-y-2 h-full hover:border-primary/40 transition">
+              <MapPin className="h-5 w-5 text-primary" />
+              <h3 className="text-base font-semibold text-foreground">Travel</h3>
+              <p className="text-sm text-muted-foreground leading-relaxed">Place-based films from the road.</p>
+              <span className="text-sm font-semibold text-primary inline-flex items-center gap-1">See the travel <ArrowRight className="h-3 w-3" /></span>
+            </div>
+          </Link>
+
+          <Link href="/duck" className="block">
+            <div className="rounded-2xl border border-border p-5 space-y-2 h-full hover:border-primary/40 transition">
+              <Heart className="h-5 w-5 text-primary" />
+              <h3 className="text-base font-semibold text-foreground">Sanctuary</h3>
+              <p className="text-sm text-muted-foreground leading-relaxed">Decent Ducks. Real care for the animals.</p>
+              <span className="text-sm font-semibold text-primary inline-flex items-center gap-1">The sanctuary <ArrowRight className="h-3 w-3" /></span>
+            </div>
+          </Link>
+
+          <Link href="/zen" className="block">
+            <div className="rounded-2xl border border-border p-5 space-y-2 h-full hover:border-primary/40 transition">
+              <Cpu className="h-5 w-5 text-primary" />
+              <h3 className="text-base font-semibold text-foreground">Zen</h3>
+              <p className="text-sm text-muted-foreground leading-relaxed">Affiliate systems that save time and money.</p>
+              <span className="text-sm font-semibold text-primary inline-flex items-center gap-1">The systems <ArrowRight className="h-3 w-3" /></span>
+            </div>
+          </Link>
+
+          <Link href="/doginaldogs" className="block">
+            <div className="rounded-2xl border border-border p-5 space-y-2 h-full hover:border-primary/40 transition">
+              <Users className="h-5 w-5 text-primary" />
+              <h3 className="text-base font-semibold text-foreground">Doginal Dogs</h3>
+              <p className="text-sm text-muted-foreground leading-relaxed">The pack, the events, the network.</p>
+              <span className="text-sm font-semibold text-primary inline-flex items-center gap-1">The pack <ArrowRight className="h-3 w-3" /></span>
+            </div>
+          </Link>
+
+          <a href="https://x.com/Ducksonx" target="_blank" rel="noopener noreferrer" className="block sm:col-span-2 lg:col-span-1">
+            <div className="rounded-2xl border border-border p-5 space-y-2 h-full hover:border-primary/40 transition">
+              <h3 className="text-base font-semibold text-foreground">Socials</h3>
+              <p className="text-sm text-muted-foreground leading-relaxed">Find the daily presence and everything else in one place.</p>
+              <span className="text-sm font-semibold text-primary inline-flex items-center gap-1">X / @Ducksonx <ArrowRight className="h-3 w-3" /></span>
+            </div>
+          </a>
         </div>
 
-        <div className="mt-16 border-t border-border/50 pt-10 max-w-2xl mx-auto text-sm text-muted-foreground leading-relaxed text-center">
-          <p>
-            Chief Duck Officer. The ground for mental clarity, real connection, and care that doesn’t perform.
+        {/* Strong final CTA */}
+        <div className="mt-16 border-t border-border/50 pt-10 max-w-2xl mx-auto text-center space-y-5">
+          <h2 className="text-2xl font-bold text-foreground">The clearest way in</h2>
+          <p className="text-muted-foreground leading-relaxed">
+            Consistent daily Spaces. That is the concrete line. Show up in the morning and the rest of the brand becomes easy to follow.
           </p>
+          <Link
+            href="/morning"
+            className="inline-flex items-center gap-2 rounded-xl bg-primary text-black font-semibold text-sm px-5 py-3 hover:bg-primary-hover transition"
+          >
+            <span>Join the morning Space</span>
+            <ArrowRight className="h-4 w-4" />
+          </Link>
         </div>
       </div>
     </div>
