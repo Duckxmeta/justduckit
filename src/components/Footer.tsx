@@ -83,10 +83,12 @@ export default function Footer() {
                 <h3 className="text-sm font-semibold text-foreground uppercase tracking-wider">Navigation</h3>
                 <ul className="mt-4 space-y-2">
                   <li><Link href="/" className="text-sm text-muted-foreground hover:text-foreground transition-colors">Home</Link></li>
+                  <li><Link href="/travel" className="text-sm text-muted-foreground hover:text-foreground transition-colors">Travel</Link></li>
+                  <li><Link href="/retreat" className="text-sm text-muted-foreground hover:text-foreground transition-colors">Retreat</Link></li>
+                  <li><Link href="/morning" className="text-sm text-muted-foreground hover:text-foreground transition-colors">Morning</Link></li>
+                  <li><Link href="/zen" className="text-sm text-muted-foreground hover:text-foreground transition-colors">Zen</Link></li>
+                  <li><Link href="/doginaldogs" className="text-sm text-muted-foreground hover:text-foreground transition-colors">Dogs</Link></li>
                   <li><Link href="/about" className="text-sm text-muted-foreground hover:text-foreground transition-colors">About</Link></li>
-                  <li><Link href="/work" className="text-sm text-muted-foreground hover:text-foreground transition-colors">Work with me</Link></li>
-                  <li><Link href="/featured" className="text-sm text-muted-foreground hover:text-foreground transition-colors">Featured</Link></li>
-                  <li><Link href="/articles" className="text-sm text-muted-foreground hover:text-foreground transition-colors">Articles</Link></li>
                 </ul>
               </nav>
               <nav aria-label="Footer Projects" className="mt-8 md:mt-0">
@@ -118,10 +120,7 @@ export default function Footer() {
                 <a href="mailto:duck@justduckit.xyz" className="text-primary hover:underline font-semibold">duck@justduckit.xyz</a>
               </p>
               <p className="mt-3 text-sm text-muted-foreground leading-relaxed">
-                Sites and listings:{" "}
-                <Link href="/work" className="text-primary hover:underline font-semibold">Work with me</Link>
-                {" · "}
-                <Link href="/featured" className="text-primary hover:underline font-semibold">Featured</Link>.
+                Daily Space and affiliations live on the main pages above.
               </p>
             </div>
           </div>
