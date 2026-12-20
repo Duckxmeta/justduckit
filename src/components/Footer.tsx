@@ -91,6 +91,7 @@ export default function Footer() {
                   <li><Link href="/about" className="text-sm text-muted-foreground hover:text-foreground transition-colors">About</Link></li>
                   <li><Link href="/social" className="text-sm text-muted-foreground hover:text-foreground transition-colors">Social</Link></li>
                   <li><Link href="/support" className="text-sm text-muted-foreground hover:text-foreground transition-colors">Support</Link></li>
+                  <li><Link href="/get-in-touch" className="text-sm text-muted-foreground hover:text-foreground transition-colors">Get in touch</Link></li>
                 </ul>
               </nav>
               <nav aria-label="Footer Projects" className="mt-8 md:mt-0">
@@ -123,6 +124,8 @@ export default function Footer() {
               </p>
               <p className="mt-3 text-sm text-muted-foreground leading-relaxed">
                 <Link href="/support" className="text-primary hover:underline font-semibold">Ways to support</Link>
+                {" · "}
+                <Link href="/get-in-touch" className="text-primary hover:underline font-semibold">Get in touch</Link>
               </p>
             </div>
           </div>
