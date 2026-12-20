@@ -3,17 +3,19 @@
 import { useState } from "react";
 
 const SOL = "CwZDNu744EPtZzDNvhdgrxFJmKq9GHygZHQb6z4ToD6n";
+const ETH = "0x3556b3cb078F4F4dEf4e8a697a3CBC64b07E49b0";
+const BTC = "bc1q6ck2r4lwraa6z27vecxrsatwv0ann906zzs7ka";
 
 export default function SupportButtons() {
-  const [copied, setCopied] = useState(false);
+  const [copied, setCopied] = useState<string | null>(null);
 
-  const copySol = async () => {
+  const copy = async (value: string, key: string) => {
     try {
-      await navigator.clipboard.writeText(SOL);
-      setCopied(true);
-      setTimeout(() => setCopied(false), 2000);
+      await navigator.clipboard.writeText(value);
+      setCopied(key);
+      setTimeout(() => setCopied(null), 2000);
     } catch {
-      setCopied(false);
+      setCopied(null);
     }
   };
 
@@ -57,18 +59,30 @@ export default function SupportButtons() {
 
       <button
         type="button"
-        onClick={copySol}
+        onClick={() => copy(SOL, "sol")}
         className="flex items-center justify-center gap-3 w-full sm:w-auto px-6 py-4 rounded-2xl bg-gradient-to-r from-[#9945FF] to-[#14F195] text-black font-semibold text-sm transition hover:opacity-90"
       >
-        <svg className="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden>
-          <path d="M4.5 16.5c-.83 0-1.5-.67-1.5-1.5V6c0-.83.67-1.5 1.5-1.5h9c.83 0 1.5.67 1.5 1.5v.5h-1.5V6h-9v9h.5V16.5H4.5zm3 3c-.83 0-1.5-.67-1.5-1.5v-9c0-.83.67-1.5 1.5-1.5h9c.83 0 1.5.67 1.5 1.5v9c0 .83-.67 1.5-1.5 1.5h-9zm1.5-1.5h6v-6h-6v6z" />
-        </svg>
-        {copied ? "Copied" : "Copy Solana address"}
+        {copied === "sol" ? "Copied" : "Copy Solana (USDC)"}
       </button>
+      <p className="text-xs text-muted-foreground break-all -mt-1">{SOL}</p>
 
-      <p className="text-xs text-muted-foreground break-all">
-        {SOL}
-      </p>
+      <button
+        type="button"
+        onClick={() => copy(ETH, "eth")}
+        className="flex items-center justify-center gap-3 w-full sm:w-auto px-6 py-4 rounded-2xl bg-[#627EEA] hover:bg-[#4e6ad8] text-white font-semibold text-sm transition"
+      >
+        {copied === "eth" ? "Copied" : "Copy ETH (USDC)"}
+      </button>
+      <p className="text-xs text-muted-foreground break-all -mt-1">{ETH}</p>
+
+      <button
+        type="button"
+        onClick={() => copy(BTC, "btc")}
+        className="flex items-center justify-center gap-3 w-full sm:w-auto px-6 py-4 rounded-2xl bg-[#F7931A] hover:bg-[#e07d0a] text-black font-semibold text-sm transition"
+      >
+        {copied === "btc" ? "Copied" : "Copy BTC"}
+      </button>
+      <p className="text-xs text-muted-foreground break-all -mt-1">{BTC}</p>
     </div>
   );
 }
