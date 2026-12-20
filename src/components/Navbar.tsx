@@ -18,6 +18,7 @@ export default function Navbar() {
     { name: "Zen", href: "/zen" },
     { name: "Dogs", href: "/doginaldogs" },
     { name: "About", href: "/about" },
+    { name: "Support", href: "/support" },
   ];
 
   return (
@@ -44,6 +45,7 @@ export default function Navbar() {
           <nav aria-label="Main Navigation" className="hidden md:flex space-x-1">
             {navigation.map((item) => {
               const isActive = pathname === item.href || (item.href !== "/" && pathname.startsWith(item.href));
+              const isSupport = item.name === "Support";
               return (
                 <Link
                   key={item.name}
@@ -51,6 +53,8 @@ export default function Navbar() {
                   className={`px-4 py-2 rounded-full text-sm font-medium transition-all ${
                     isActive
                       ? "bg-primary text-black font-semibold shadow-md shadow-primary/20"
+                      : isSupport
+                      ? "text-muted-foreground/70 hover:text-foreground hover:bg-white/5"
                       : "text-muted-foreground hover:text-foreground hover:bg-white/5"
                   }`}
                 >
@@ -77,6 +81,7 @@ export default function Navbar() {
           <div className="space-y-1 px-2 pb-3 pt-2">
             {navigation.map((item) => {
               const isActive = pathname === item.href || (item.href !== "/" && pathname.startsWith(item.href));
+              const isSupport = item.name === "Support";
               return (
                 <Link
                   key={item.name}
@@ -85,6 +90,8 @@ export default function Navbar() {
                   className={`block rounded-lg px-3 py-2 text-base font-medium transition-all ${
                     isActive
                       ? "bg-primary text-black font-semibold"
+                      : isSupport
+                      ? "text-muted-foreground/70 hover:bg-white/5 hover:text-foreground"
                       : "text-muted-foreground hover:bg-white/5 hover:text-foreground"
                   }`}
                 >
