@@ -89,6 +89,7 @@ export default function Footer() {
                   <li><Link href="/zen" className="text-sm text-muted-foreground hover:text-foreground transition-colors">Zen</Link></li>
                   <li><Link href="/doginaldogs" className="text-sm text-muted-foreground hover:text-foreground transition-colors">Dogs</Link></li>
                   <li><Link href="/about" className="text-sm text-muted-foreground hover:text-foreground transition-colors">About</Link></li>
+                  <li><Link href="/social" className="text-sm text-muted-foreground hover:text-foreground transition-colors">Social</Link></li>
                   <li><Link href="/support" className="text-sm text-muted-foreground hover:text-foreground transition-colors">Support</Link></li>
                 </ul>
               </nav>
