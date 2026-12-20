@@ -2,6 +2,7 @@
 
 import React, { useState } from "react";
 import { Send, CheckCircle2, AlertCircle, Loader2 } from "lucide-react";
+import Link from "next/link";
 
 const ENDPOINT = process.env.NEXT_PUBLIC_SOCIAL_WEBHOOK_URL || "";
 
@@ -67,6 +68,12 @@ export default function SocialVisitForm() {
         <h2 className="text-2xl font-extrabold text-foreground">Message sent. Thank you.</h2>
         <p className="text-sm text-muted-foreground">
           Your request was sent. If you left an email, a confirmation is on its way.
+        </p>
+        <p className="text-sm text-muted-foreground">
+          Want to support the work?{" "}
+          <Link href="/support" className="text-primary font-semibold hover:underline">
+            See the ways to support →
+          </Link>
         </p>
       </div>
     );
