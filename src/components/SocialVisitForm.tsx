@@ -2,7 +2,6 @@
 
 import React, { useState } from "react";
 import { Send, CheckCircle2, AlertCircle, Loader2 } from "lucide-react";
-import SupportButtons from "@/components/SupportButtons";
 
 const ENDPOINT = process.env.NEXT_PUBLIC_SOCIAL_WEBHOOK_URL || "";
 
@@ -35,8 +34,6 @@ export default function SocialVisitForm() {
       setError("Form isn't connected yet. Please text (615) 669-4135 instead.");
       return;
     }
-    // Keep the original fields the webhook already stores. offer stays as a
-    // note so the Apps Script payload shape does not change.
     const payload = {
       name: f.name,
       business: f.business,
@@ -69,9 +66,8 @@ export default function SocialVisitForm() {
         <CheckCircle2 className="h-8 w-8 text-primary" />
         <h2 className="text-2xl font-extrabold text-foreground">Message sent. Thank you.</h2>
         <p className="text-sm text-muted-foreground">
-          Your request was sent. If you left an email, a confirmation is on its way. A visit is not a paid booking — if you want to support the work, a tip is appreciated.
+          Your request was sent. If you left an email, a confirmation is on its way.
         </p>
-        <SupportButtons />
       </div>
     );
   }
@@ -84,7 +80,7 @@ export default function SocialVisitForm() {
     >
       <h2 className="text-2xl font-extrabold text-foreground">Request a visit</h2>
       <p className="text-sm text-muted-foreground -mt-2">
-        A business, a landmark, or a story. Anyone can request a visit. Your message is sent to Duck. There is no paid feature to check out after you submit.
+        A business, a landmark, or a story. Anyone can request a visit. Your message is sent to Duck.
       </p>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
