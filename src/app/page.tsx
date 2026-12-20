@@ -19,7 +19,7 @@ export default function Home() {
         <div className="text-center max-w-2xl mx-auto space-y-5">
           <p className="text-sm font-mono uppercase tracking-widest text-primary">Chief Duck Officer</p>
           <h1 className="text-4xl font-extrabold tracking-tight sm:text-5xl text-foreground">
-            Travel content creator. Strong Doginal Dogs affiliation.
+            Quack with the pack
           </h1>
           <p className="text-base sm:text-lg leading-relaxed text-foreground font-medium">
             This is the hub. Daily morning Spaces, place-based films, the sanctuary, the retreat, and the affiliations that support the work.
