@@ -20,7 +20,6 @@ export default function Navbar() {
     { name: "About", href: "/about" },
     { name: "Social", href: "/social" },
     { name: "Support", href: "/support" },
-    { name: "Get in touch", href: "/get-in-touch" },
   ];
 
   return (
@@ -47,7 +46,7 @@ export default function Navbar() {
           <nav aria-label="Main Navigation" className="hidden md:flex space-x-1">
             {navigation.map((item) => {
               const isActive = pathname === item.href || (item.href !== "/" && pathname.startsWith(item.href));
-              const isQuiet = ["Support", "Social", "Get in touch"].includes(item.name);
+              const isQuiet = ["Support", "Social"].includes(item.name);
               return (
                 <Link
                   key={item.name}
@@ -83,7 +82,7 @@ export default function Navbar() {
           <div className="space-y-1 px-2 pb-3 pt-2">
             {navigation.map((item) => {
               const isActive = pathname === item.href || (item.href !== "/" && pathname.startsWith(item.href));
-              const isQuiet = ["Support", "Social", "Get in touch"].includes(item.name);
+              const isQuiet = ["Support", "Social"].includes(item.name);
               return (
                 <Link
                   key={item.name}
