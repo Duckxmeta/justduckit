@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
+import SocialVisitForm from "@/components/SocialVisitForm";
 
 export const metadata: Metadata = {
   title: "Social",
-  description: "All the places to find JustDuckIt. X, Instagram, Facebook, TikTok, and YouTube.",
+  description: "All the places to find JustDuckIt, plus request a video or promotional visit.",
   alternates: { canonical: "https://justduckit.xyz/social" },
 };
 
@@ -49,10 +50,10 @@ const links = [
 export default function Social() {
   return (
     <div className="mx-auto max-w-2xl px-6 py-16 sm:py-24">
-      <div className="space-y-10">
+      <div className="space-y-12">
         <div className="text-center space-y-3">
           <h1 className="text-4xl font-extrabold tracking-tight text-foreground">Social</h1>
-          <p className="text-lg text-muted-foreground">All the places to follow along.</p>
+          <p className="text-lg text-muted-foreground">Follow along, or request a video visit.</p>
         </div>
 
         <div className="grid grid-cols-2 sm:grid-cols-3 gap-4">
@@ -69,6 +70,8 @@ export default function Social() {
             </a>
           ))}
         </div>
+
+        <SocialVisitForm />
       </div>
     </div>
   );
