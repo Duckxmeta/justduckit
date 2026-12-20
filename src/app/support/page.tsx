@@ -3,7 +3,7 @@ import SupportButtons from "@/components/SupportButtons";
 
 export const metadata: Metadata = {
   title: "Support",
-  description: "Clear ways to bless or support the work. PayPal, Cash App, Stripe, crypto, and the Decent Ducks NFT collection.",
+  description: "Ways to support the work: payments, Decent Ducks NFT, and virtual sanctuary adoptions that help care for the rescue birds.",
   alternates: { canonical: "https://justduckit.xyz/support" },
 };
 
@@ -13,23 +13,34 @@ export default function Support() {
       <div className="space-y-8 text-center">
         <h1 className="text-4xl font-extrabold tracking-tight text-foreground">Support</h1>
         <p className="text-lg text-muted-foreground leading-relaxed">
-          If you want to bless the work, here are the clear ways. No pressure. Just easy.
+          Clear ways to support the work. No pressure. Just easy.
         </p>
+
         <div className="pt-2">
           <SupportButtons />
         </div>
-        <div className="pt-4">
+
+        <div className="pt-4 flex flex-col gap-3">
           <a
             href="https://www.solonchain.io/marketplace/collection/decent_ducks"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 rounded-2xl border border-border px-6 py-4 text-sm font-semibold text-foreground hover:border-primary/40 transition"
+            className="inline-flex items-center justify-center gap-2 rounded-2xl border border-border px-6 py-4 text-sm font-semibold text-foreground hover:border-primary/40 transition"
           >
             Decent Ducks NFT collection
           </a>
+          <a
+            href="https://adoptaduck.org"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center justify-center gap-2 rounded-2xl border border-border px-6 py-4 text-sm font-semibold text-foreground hover:border-primary/40 transition"
+          >
+            Virtual sanctuary adoptions (adoptaduck.org)
+          </a>
         </div>
+
         <p className="text-sm text-muted-foreground">
-          Daily Spaces, the sanctuary, the retreat, and the films all keep going because people show up.
+          Virtual adoptions help care for the rescue birds at Decent Ducks Sanctuary.
         </p>
       </div>
     </div>
