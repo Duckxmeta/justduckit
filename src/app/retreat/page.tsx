@@ -78,6 +78,10 @@ export default function Retreat() {
               sizes="(max-width: 768px) 100vw, 768px"
             />
           </div>
+          <div className="rounded-2xl border border-dashed border-border p-5 text-center">
+            <p className="text-sm font-semibold text-foreground">Ticket link</p>
+            <p className="text-sm text-muted-foreground mt-1">Coming soon. This is where the official ticket drop will live.</p>
+          </div>
         </div>
 
         <div className="pt-2 flex flex-wrap gap-4">
