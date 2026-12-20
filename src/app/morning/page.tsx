@@ -46,14 +46,28 @@ export default function Morning() {
           </div>
         </div>
 
-        <div className="relative aspect-[4/5] max-w-md mx-auto overflow-hidden rounded-2xl border border-border">
-          <Image
-            src="/media/morning-cartoon.jpg"
-            alt="Vee and Duck cartoon"
-            fill
-            className="object-cover"
-            sizes="(max-width: 768px) 100vw, 448px"
-          />
+        <div className="space-y-4">
+          <p className="text-center text-sm text-muted-foreground">Space hosts</p>
+          <div className="grid grid-cols-2 gap-4 max-w-md mx-auto">
+            <div className="relative aspect-square overflow-hidden rounded-2xl border border-border">
+              <Image
+                src="/media/vee-pfp.jpg"
+                alt="Vee"
+                fill
+                className="object-cover"
+                sizes="200px"
+              />
+            </div>
+            <div className="relative aspect-square overflow-hidden rounded-2xl border border-border">
+              <Image
+                src="/media/duck-pfp.jpg"
+                alt="Duck"
+                fill
+                className="object-cover"
+                sizes="200px"
+              />
+            </div>
+          </div>
         </div>
       </div>
     </div>
