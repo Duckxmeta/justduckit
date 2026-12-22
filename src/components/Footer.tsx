@@ -37,12 +37,12 @@ export default function Footer() {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="border-t border-border bg-background/50 backdrop-blur-sm mt-auto">
+    <footer className="border-t border-white/10 bg-background/40 backdrop-blur-xl mt-auto">
       <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
         <div className="xl:grid xl:grid-cols-3 xl:gap-8">
           <div className="space-y-4 xl:col-span-1">
             <Link href="/" className="flex items-center gap-3">
-              <div className="relative h-7 w-7 overflow-hidden rounded-lg border border-border">
+              <div className="relative h-7 w-7 overflow-hidden rounded-lg border border-white/15">
                 <Image
                   src="/media/decent-ducks-nft-solana.png"
                   alt="JustDuckIt black duck logo"
@@ -127,7 +127,7 @@ export default function Footer() {
             </div>
           </div>
         </div>
-        <div className="mt-12 border-t border-border pt-8 flex items-center justify-between flex-wrap gap-4">
+        <div className="mt-12 border-t border-white/10 pt-8 flex items-center justify-between flex-wrap gap-4">
           <p className="text-sm text-muted-foreground">
             &copy; {currentYear} JustDuckIt. All rights reserved.
           </p>
