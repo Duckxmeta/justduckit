@@ -23,12 +23,12 @@ export default function Navbar() {
   ];
 
   return (
-    <header className="sticky top-0 z-50 w-full border-b border-border glass-panel transition-all duration-300">
+    <header className="sticky top-0 z-50 w-full liquid-glass-nav transition-all duration-300">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex h-16 items-center justify-between">
           <div className="flex">
             <Link href="/" className="flex flex-shrink-0 items-center gap-3 group">
-              <div className="relative h-9 w-9 overflow-hidden rounded-lg border border-border group-hover:border-primary transition-colors">
+              <div className="relative h-9 w-9 overflow-hidden rounded-lg border border-white/15 group-hover:border-primary transition-colors">
                 <Image
                   src="/media/decent-ducks-nft-solana.png"
                   alt="JustDuckIt black duck logo"
@@ -55,8 +55,8 @@ export default function Navbar() {
                     isActive
                       ? "bg-primary text-black font-semibold shadow-md shadow-primary/20"
                       : isQuiet
-                      ? "text-muted-foreground/70 hover:text-foreground hover:bg-white/5"
-                      : "text-muted-foreground hover:text-foreground hover:bg-white/5"
+                      ? "text-muted-foreground/70 hover:text-foreground hover:bg-white/10"
+                      : "text-muted-foreground hover:text-foreground hover:bg-white/10"
                   }`}
                 >
                   {item.name}
@@ -68,7 +68,7 @@ export default function Navbar() {
           <div className="flex md:hidden">
             <button
               onClick={() => setIsOpen(!isOpen)}
-              className="inline-flex items-center justify-center rounded-md p-2 text-muted-foreground hover:bg-white/5 hover:text-foreground focus:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+              className="inline-flex items-center justify-center rounded-md p-2 text-muted-foreground hover:bg-white/10 hover:text-foreground focus:outline-none focus-visible:ring-2 focus-visible:ring-primary"
               aria-label="Toggle navigation menu"
             >
               {isOpen ? <X className="h-6 w-6" aria-hidden="true" /> : <Menu className="h-6 w-6" aria-hidden="true" />}
@@ -78,7 +78,7 @@ export default function Navbar() {
       </div>
 
       {isOpen && (
-        <nav aria-label="Mobile Navigation" className="md:hidden border-t border-border bg-background/95 backdrop-blur-md">
+        <nav aria-label="Mobile Navigation" className="md:hidden border-t border-white/10 bg-background/70 backdrop-blur-xl">
           <div className="space-y-1 px-2 pb-3 pt-2">
             {navigation.map((item) => {
               const isActive = pathname === item.href || (item.href !== "/" && pathname.startsWith(item.href));
@@ -92,8 +92,8 @@ export default function Navbar() {
                     isActive
                       ? "bg-primary text-black font-semibold"
                       : isQuiet
-                      ? "text-muted-foreground/70 hover:bg-white/5 hover:text-foreground"
-                      : "text-muted-foreground hover:bg-white/5 hover:text-foreground"
+                      ? "text-muted-foreground/70 hover:bg-white/10 hover:text-foreground"
+                      : "text-muted-foreground hover:bg-white/10 hover:text-foreground"
                   }`}
                 >
                   {item.name}
